@@ -1,8 +1,161 @@
 {
-  "generated_utc": "2026-11-29T15:19:09Z",
-  "date": "2026-11-29",
-  "total_fetched": 0,
-  "relevant_count": 0,
+  "generated_utc": "2026-11-30T18:47:46Z",
+  "date": "2026-11-30",
+  "total_fetched": 36,
+  "relevant_count": 8,
   "min_score": 3,
-  "articles": []
+  "articles": [
+    {
+      "arxiv_id": "2611.37443v1",
+      "title": "Precise radial velocities of giant stars. XVIII. Rotation periods based on photometry, activity, and radial velocity",
+      "abstract": "Precise radial velocities were collected over 12 years for a sample of 373 presumably single G- and K-type giants at Lick Observatory. Observations of a large fraction of these stars continued with SONG, CARMENES, and Waltz, covering a total of 27 years to date. Some display radial velocity variations that cannot clearly be attributed to substellar companions. We aim to find rotation periods of these stars to avoid confusion of spot-induced radial velocity modulation with a planetary signal and to characterise these potential exoplanet host stars. We searched for periodic variations in archival activity data from Mount Wilson Observatory, Hipparcos epoch photometry, and the Lick radial velocity data, using generalised Lomb-Scargle periodograms and Gaussian process modelling. To constrain possible rotation periods, we used upper limits derived from rotational velocities, $v \\sin i$, and stellar radii. We found plausible rotation periods for a total of 31 stars from the sample, ranging from about 25 d to 800 d. Of these, 18 show a consistent period in at least two independent datasets. Eleven of these include a compatible period in the radial velocity data, supporting the notion that rotational modulation contributes to their observed radial velocity variations. Stars with shorter rotation periods generally show higher levels of chromospheric activity. The identified rotation periods provide a basis for distinguishing spot-induced radial velocity modulation from planetary signals in the Lick giant sample, while also contributing to our understanding of rotation in single G and K giants.",
+      "authors": [
+        "Silas Janke",
+        "Sabine Reffert"
+      ],
+      "url": "https://arxiv.org/abs/2611.37443v1",
+      "category": "astro-ph.SR",
+      "published": "2026-11-27",
+      "score": 6,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2611.37229v1",
+      "title": "Fisher and Bayes: accelerated gravitational-wave inference with model-informed seeding",
+      "abstract": "Bayesian inference of transient gravitational-wave signals typically relies on stochastic samplers initialised from the prior. For signals with a high signal-to-noise ratio, which are increasingly common as detector sensitivity improves, this makes exploration of the parameter space inefficient. We instead seed sampling from a Gaussian mixture model, with modes located by differential evolution and covariances set by the Fisher information matrix. We use the mixture in four ways: as a direct posterior approximation truncated to the prior support; as a proposal for rejection sampling; as the initial distribution for sequential Monte Carlo; and as an effective prior for nested sampling via posterior repartitioning. The direct approximation is near-instantaneous and provides a useful first look, but it is not statistically consistent with reference posteriors, even at high signal-to-noise ratio. The other three methods correct for the approximation, achieving speed-ups of up to a factor of ~4 over nested sampling on gravitational-wave examples, with a trade-off between speed and accuracy. Simulation studies quantify this trade-off, and a large-scale probability-probability test confirms that Laplace-seeded sequential Monte Carlo is unbiased, if properly configured. However, we find that seeding of a poor quality, such as missed modes, can diminish efficiency and accuracy. Overall, we conclude that model-informed seeding can provide modest acceleration and a rapid first look at the posterior distribution for gravitational-wave signals.",
+      "authors": [
+        "Gregory Ashton",
+        "Michael J. Williams"
+      ],
+      "url": "https://arxiv.org/abs/2611.37229v1",
+      "category": "astro-ph.IM",
+      "published": "2026-11-27",
+      "score": 6,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2611.37179v1",
+      "title": "Ballistic surfing acceleration: A physical alternative to diffusive shock acceleration for cosmic rays",
+      "abstract": "Particle acceleration at collisionless shocks is widely invoked to explain the origin of cosmic rays and non-thermal emission throughout the Universe, yet its physical basis remains unresolved. While the standard paradigm of diffusive shock acceleration (DSA) attributes energization to stochastic shock crossings, its theoretical foundations have recently been called into question. A first-principles electrodynamic analysis instead identifies stochastic wave energization (SWE) and ballistic surfing acceleration (BSA) as the dominant mechanisms that accelerate particles from thermal to relativistic velocities at shocks. While SWE operates within the shock structure via strong wave-particle interactions, BSA is initiated once the particle gyroradius exceeds the shock transition width, operating primarily in the region external to the shock layer. Driven by the convective electric field, BSA quantitatively reproduces the observed cosmic-ray spectral index of -2.7 below the knee and -3 above the knee. The knee energy at 5 PeV is interpreted as a geometric condition occurring when the particle gyrodiameter matches the characteristic shock length ~1 pc. This mechanism predicts acceleration times of approximately 500 years, consistent with astrophysical constraints, and requires potential drops of only ~10 TV along supernova remnant shocks to account for the PeV-scale spectrum. When applied to relativistic electrons in galaxy-cluster merger shocks, BSA explains acceleration to Lorentz factors of $γ\\sim 10^4-10^5$ and accounts for the observed properties of radio-relic emission. By grounding shock acceleration directly in electric-field work, BSA provides a physically sound framework that fundamentally challenges the validity of the diffusive paradigm, which rests upon unphysical assumptions.",
+      "authors": [
+        "Krzysztof Stasiewicz"
+      ],
+      "url": "https://arxiv.org/abs/2611.37179v1",
+      "category": "astro-ph.HE",
+      "published": "2026-11-27",
+      "score": 5,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2611.36765v1",
+      "title": "Calibrating a Near-IR Metallicity Relation for Mid-to-Late M Dwarfs",
+      "abstract": "Measuring M-dwarf metallicities is challenging due to these stars' ubiquitous molecular bands that completely disguise the continuum, particularly given the limitations of theoretical models. In this work, we develop a new calibration that uses absolute $K$-band magnitude and the central line of the near-infrared Ca II triplet at 8542$\\mathring{A}$ to estimate [Fe/H] for inactive, mid-to-late M dwarfs. We show that existing relations are discrepant in the low-mass M-dwarf regime, highlighting the need for mid-to-late M dwarfs with external constraints on metallicity to calibrate this indicator. To this end, we use the high-resolution TRES and MAROON-X spectrographs to calibrate our relation using low-mass M dwarfs in wide binaries with FGK stars for which we homogeneously measure metallicities using the TRES-uberMS code. We observe 69 wide binaries and downselect to a curated sample of 36 pairs, avoiding primaries with unreliable properties, active M dwarfs, and unresolved multiples. Our relation produces median uncertainties of $\\pm0.07$ dex in [Fe/H] (or $\\pm0.05$ dex in [$α$/H]). We apply this relation to 118 single, inactive stars from a volume-complete sample of mid-to-late M dwarfs within 15pc. There are 19 known planet hosts in this sample, and we find tentative evidence (94% confidence) that these planet hosts are preferentially metal rich. Our FGK-M observing campaign also identifies two new M-dwarf spectroscopic binaries that are members of higher-order multiples, HD 90089 BD and 2MASS J1705+3101 AB, and we provide full orbital characterization of the inner systems.",
+      "authors": [
+        "Emily K. Pass",
+        "David W. Latham",
+        "David Charbonneau",
+        "Andrew Vanderburg",
+        "Jennifer G. Winters",
+        "Phillip A. Cargile",
+        "Allyson Bieryla",
+        "Perry Berlind",
+        "Michael L. Calkins",
+        "Gilbert A. Esquerdo",
+        "Jessica Mink"
+      ],
+      "url": "https://arxiv.org/abs/2611.36765v1",
+      "category": "astro-ph.EP",
+      "published": "2026-11-27",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2611.37900v1",
+      "title": "From Dense Cores to Young Stars: The Ages, Velocities, and Dynamics of $ρ$ Ophiuchi",
+      "abstract": "The $ρ$ Ophiuchi star forming complex ($ρ$ Oph) is one of the nearest and most active sites of ongoing star formation, comprising multiple clouds and substructures differentially exposed to stellar feedback, making it a prime case study for feedback-driven compression, sequential star formation, and cloud-cloud interactions shaping diverse stellar populations. We present a demographic and kinematic study of $ρ$ Oph, combining catalogs of protostars, dense cores, and pre-main-sequence stars into a unified catalog spanning 17 subregions, and some of the regions, like L1689 and L1688, are decomposed into on- and off-cloud components. Using protostellar class lifetimes and isochronal fitting, we derive ages across the complex, revealing a west-to-east gradient spanning ~1-8 Myr, with off-cloud populations typically older by $\\sim1$ Myr. Using transverse velocities and dynamical traceback, we find that compression arcs within L1688 identified by previous work are kinematically distinct and may be remnants of separate star formation episodes. Similar ages but distinct kinematics within the arcs suggest an ongoing collision, potentially contributing to more star formation and the large stellar population of $ρ$ Oph. More broadly, heterogeneous velocity patterns across the complex suggest that feedback, cloud-cloud interactions and local cloud structure collectively shape its dynamical evolution. These results suggest a single, feedback-driven sequence is insufficient for the dynamical complexity of environments like $ρ$ Oph.",
+      "authors": [
+        "Sharone E. Abhilash",
+        "Ronan Kerr",
+        "Alexandre Roman Lopes",
+        "Sergio Sánchez-Sanjuán",
+        "Lisa Prato",
+        "Travis A. Rector",
+        "José G. Fernández-Trincado",
+        "Richard R. Lane",
+        "Keivan G. Stassun",
+        "Marina Kounkel"
+      ],
+      "url": "https://arxiv.org/abs/2611.37900v1",
+      "category": "astro-ph.SR",
+      "published": "2026-11-27",
+      "score": 4,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2611.37794v1",
+      "title": "The Pristine Inner Galaxy Survey (PIGS) XII: Photometric data release and follow-up strategy for 4MOST",
+      "abstract": "Metal-poor stars in the inner Galaxy are ancient probes of the early Milky Way. We present the photometric data release of the Pristine Inner Galaxy Survey (PIGS), designed to identify metal-poor stars in this region. PIGS is based on CFHT/MegaCam CaHK imaging over 340 deg^2 toward the Galactic bulge and the Sagittarius dwarf galaxy, and has been reprocessed and calibrated to the scale of the main Pristine survey. We release the CaHK photometry for 55 million stars in both PIGS and Gaia DR3, with typical CaHK uncertainties < 0.1 mag for G < 19.5, and photometric metallicities for ~36 million stars, of which ~11 million pass basic quality cuts. A comparison with spectroscopic metallicities shows that an empirical extinction rescaling is required to minimise photometric metallicity-extinction trends. After this correction, there is a good correlation between spectroscopic and photometric metallicities, with a systematic offset of ~0.35 dex and a dispersion increasing from ~0.2 dex for E(B-V) < 0.35 to 0.3-0.45 dex for E(B-V) up to 0.6-0.8. Over 1.2 million stars with G < 17 pass our stricter quality criteria, with ~20%, 1.4% and 0.04% having [Fe/H]_phot < -1, -2, and -3, respectively (after the 0.35 dex correction). Using high-resolution spectra of extremely metal-poor stars, we assess the potential effect of interstellar Ca H&K on PIGS photometric metallicities and find typical metallicity biases of ~0.05 dex, reaching ~0.2 dex in the strongest case. We present the strategy for the 4MOST 4MIDABLE-LR/VMP_PIGS sub-survey, which will result in R ~ 6,500 spectroscopy for ~20,000 inner-Galaxy stars with [Fe/H]_phot < -1.75. This dataset will enable unique chemo-dynamical studies of the ancient inner Milky Way.",
+      "authors": [
+        "Anke Ardern-Arentsen",
+        "Nicolas F. Martin",
+        "Else Starkenburg",
+        "Zhen Yuan",
+        "Aleksandra Isajeva",
+        "Cristina Chiappini",
+        "Ivan Minchev",
+        "Sébastien Fabbro",
+        "Vanessa Hill",
+        "Pascale Jablonka",
+        "Georges Kordopatis",
+        "Julio F. Navarro",
+        "Rubén Sánchez-Janssen",
+        "Akshara Viswanathan",
+        "Sara Vitali"
+      ],
+      "url": "https://arxiv.org/abs/2611.37794v1",
+      "category": "astro-ph.SR",
+      "published": "2026-11-27",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2611.36956v1",
+      "title": "Different origins for the line-emitting and photospheric components in Tidal Disruption Events: A case for ASASSN-14ae",
+      "abstract": "Tidal disruption events (TDEs) are believed to launch outflows that play a crucial role in producing optical emission lines. In this study, we investigate emission properties expected within the wind-driven outflow framework, in which an outflow is continuously injected from the central engine. We perform radiative transfer calculations to compute synthetic line properties and apply the model to the optical TDE ASASSN-14ae. We find that a two-component structure with a high density contrast, consisting of an optically thick inner layer and an optically thin outer layer, is required to simultaneously reproduce the observed photospheric and H$α$ properties. The optically thin component exhibits a power-law temporal evolution in the mass-outflow rate and kinetic power, with the total ejected mass of $\\sim 0.25 M_{\\odot}$, indicating that it might originate in a super-Eddington accretion-disk-driven outflow. The optically thick component is responsible for the photospheric emission, and we argue that this component is more plausibly interpreted as a quasi-hydrostatic envelope rather than an outflow. Interestingly, the kinetic power of the optically-thin component and the bolometric luminosity originating from the optically-thick component are comparable, and they share the same temporal evolution. This finding indicates that these two components are energetically linked through an equipartition process -- pointing to a scenario in which the accretion energy is first converted to the kinetic energy of the outflow, and then this energy is dissipated to the envelope through the outflow-envelope interaction before it emerges from the surface of the envelope.",
+      "authors": [
+        "Hare Takifuji",
+        "Keiichi Maeda"
+      ],
+      "url": "https://arxiv.org/abs/2611.36956v1",
+      "category": "astro-ph.SR",
+      "published": "2026-11-27",
+      "score": 4,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2611.36862v1",
+      "title": "A Quantitative Reconciliation of Conflicting Galactic Center Excess Inferences",
+      "abstract": "Inferences about the Galactic Center Gamma-Ray Excess (GCE) depend strongly on analysis choices, but the magnitude of that dependence has not been quantified within a single controlled framework. We present an open-source pipeline that varies morphology, masking, interstellar emission model, source-finding, energy, and background freedom simultaneously on one Fermi-LAT data selection, validated with injection controls on synthetic skies. Applied to 16.5 years of Fermi-LAT data, the framework separates a robust detection from a fragile morphology. The excess is recovered under every one of 25 IEMs tested. Its morphology is not: under a single-template background the inferred significance moves by a factor of 30 as the background bends, and the standard aggressive mask cannot produce a valid test statistic at GeV energies. Under the ring-decomposed Pohl22 background the stellar bulge is preferred over every dark-matter template by $Δ$AIC = +888, but the preference does not survive a change of background. The bulge wins in only three or four of 23 Cholis models; Pohl22 fits the data worst of the 25; and the six best-fitting backgrounds disagree on a winner. A sum-of-squares decomposition attributes 96.89 per cent of the variation in stellar-template fit quality to the IEM, against 20.94 per cent for spherical dark matter. The Macias-Di Mauro disagreement is reproduced inside one pipeline and is dominated by IEM choice. Morphological evidence for either hypothesis is not currently decisive.",
+      "authors": [
+        "Afeefa Anwar",
+        "Oren Pernica",
+        "Prithiga Ravichandran",
+        "Hussain Dalal",
+        "Tianbo Shen"
+      ],
+      "url": "https://arxiv.org/abs/2611.36862v1",
+      "category": "astro-ph.HE",
+      "published": "2026-11-27",
+      "score": 3,
+      "tier": 3,
+      "instrument": "RC400"
+    }
+  ]
 }
