@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-08T17:55:57Z",
-  "date": "2026-12-08",
-  "total_fetched": 91,
-  "relevant_count": 17,
+  "generated_utc": "2026-12-09T20:18:38Z",
+  "date": "2026-12-09",
+  "total_fetched": 152,
+  "relevant_count": 25,
   "min_score": 3,
   "articles": [
     {
@@ -33,6 +33,130 @@
       "category": "astro-ph.HE",
       "published": "2026-12-06",
       "score": 12,
+      "tier": 1,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.12908v1",
+      "title": "CM Microscopii: an ER UMa-type dwarf nova with a permanent-superhumper standstill",
+      "abstract": "We report new optical studies of the cataclysmic variable, CM Mic, aiming to understand its hybrid light-curve properties of multiple dwarf-nova subtypes. The optical photometric observations covering superoutbursts and standstills that we study have been obtained from the Transiting Exoplanet Survey Satellite (TESS) and ground-based telescopes. We also use time-resolved spectra obtained with the Southern African Large Telescope and the 1.9-m telescope of the South African Astronomical Observatory. We find that CM Mic in standstill shows a photometric period of 0.080340(3) d that coincides with the positive superhump period detected in superoutburst. Thus, CM Mic in standstill behaves as a permanent superhumper. By comparing its superhump properties in superoutbursts and standstills, we reveal that the permanent superhump period agrees with that in the middle of superoutbursts but does not evolve as in those, implying long timescales in accretion and mass-transfer rates. Its alternation between the standstill and outburst states implies a change in the mass-transfer rate by a factor of $\\geq$1.05--1.4 near the critical value. Its spectroscopic period is determined as 0.077059(3) d. Interpreting this as its orbital period, we obtain its mass ratio as 0.17(1), consistent with standard evolutionary models of cataclysmic variables. The Doppler map of H$α$ and a transient P Cygni profile in He~\\textsc{i}~5876 imply that the narrow emission components in optical lines dominantly originate from disc winds. These points establish CM Mic as an important laboratory for studying the tidally unstable disc around the critical mass-transfer rate.",
+      "authors": [
+        "Yusuke Tampo",
+        "David A. H. Buckley",
+        "Nikita Rawat",
+        "Stephen B. Potter",
+        "Patrick Woudt",
+        "Paul J. Groot",
+        "Anke van Dyk"
+      ],
+      "url": "https://arxiv.org/abs/2612.12908v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-08",
+      "score": 10,
+      "tier": 1,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.13499v1",
+      "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes",
+      "abstract": "We present the analysis of ten TESS objects-of-interest (TOIs) residing within the radius-period parameter space known as the 'Neptunian desert'. Planet candidates in the Neptunian desert are highly susceptible to hierarchical triple system (HTS) false positives. HTSs have a compact inner binary and a more distant outer tertiary star. They particularly affect the Neptunian desert as the inner binaries often have periods in the same range as the desert, and contamination from the outer tertiary makes the binary eclipses shallow enough to resemble a planetary transit. HTSs present as flat lines in radial velocity measurements, as the long-period tertiary star typically dominates the light, and hence are a difficult form of false positive in large transit surveys such as the Transiting Exoplanet Survey Satellite (TESS). We performed simultaneous multi-wavelength observations of a sample of Neptunian desert TOIs with MuSCAT3 and 4 to assess the chromaticity of their transits and validate the best candidates for radial velocity follow-up. Combining this with TESS photometry, we validate TOI-3255 b as a planet and identify the nature of the other TOIs. We perform a joint fit of the validated planet to constrain its planetary parameters. We find a high fraction of the remaining false positives to be chromatic blended eclipses and confirm two to be HTSs. We use two vetting pipelines, triceratops+ and RAVEN, to further corroborate our findings. We compare the efficacy of the two vetting pipelines and discuss how our findings should impact follow-up strategies for Neptunian desert planet candidates.",
+      "authors": [
+        "Isobel S. Lockley",
+        "David J. Armstrong",
+        "Kaiming Cui",
+        "Karen A. Collins",
+        "Andreas Hadjigeorghiou",
+        "Yoshi N. E. Eschen",
+        "Morgan A. Mitchell",
+        "Colin Littlefield",
+        "Robert J. S. Airey",
+        "Ioannis Apergis",
+        "Khalid Barkaoui",
+        "James A. Blake",
+        "Sarah Deveny",
+        "Akihiko Fukui",
+        "Steve B. Howell",
+        "Ismael Mireles",
+        "Norio Narita",
+        "Richard P. Schwarz",
+        "Avi Shporer",
+        "Gregor Srdoc",
+        "Keivan G. Stassun",
+        "Carl Ziegler"
+      ],
+      "url": "https://arxiv.org/abs/2612.13499v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-08",
+      "score": 8,
+      "tier": 1,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.12591v1",
+      "title": "Discovery, photometric follow-up and analysis of periodic variability and system parameters of WZ Sge-type dwarf nova TCP J05415572-2308340",
+      "abstract": "We present the discovery, photometric follow-up, and analysis of the dwarf nova TCP J05415572-2308340, detected during its 2025 superoutburst by the New Milky Way survey. The outburst reached a peak magnitude of $12^{m}.79$ in the $g$-band, with a total amplitude of $\\sim 7^{m}.9$. Analysis of archival data reveals a previous outburst in 2013, suggesting a supercycle of approximately 12 years. Photometric monitoring over more than 20 days revealed a light curve characteristic of WZ Sge-type dwarf novae, showing an initial decline, a plateau phase, and a sharp drop to quiescence without observed rebrightenings. The superhump period during stage B increased linearly from $0.0547$ to $0.0554$ days, with a period derivative of $\\dot{P}/P = (5.36\\pm0.2)\\times10^{-5}$, the O-C diagram exhibits a parabolic behaviour expected for a steadily increasing superhump period. Using empirical correlations, we estimate an orbital period of $P_{\\mathrm{orb}}\\approx0.0540$ days. The derived system parameters are: secondary mass $M_{\\mathrm{rd}}\\approx0.066M_{\\odot}$, mass ratio $q=0.083$, and binary separation $a=0.57R_{\\odot}$. The distance is estimated at $\\sim495$ pc from both photogeometric Gaia data and the Patterson absolute magnitude-period relation. The extremely low secondary mass suggests that the donor star may be a brown dwarf, making this system a candidate period bouncer -- a cataclysmic variable that has evolved past the minimum orbital period. The combination of a long superoutburst recurrence time, a large outburst amplitude ($7.88$ mag in $g$ band), absence of normal outbursts, short orbital period, and probable brown dwarf donor allow us to classify J0541 as a dwarf nova of WZ Sge subclass of SU UMa-type.",
+      "authors": [
+        "A. N. Tarasenkov",
+        "S. V. Nazarov",
+        "F. -J. Hambsch",
+        "T. V. Migal",
+        "K. V. Sokolovsky",
+        "S. A. Korotkiy",
+        "E. Saveleva",
+        "S. Yu. Shugarov",
+        "O. V. Vozyakova",
+        "G. M. Hamed",
+        "A. M. Abdelaziz",
+        "I. E. Molotov",
+        "M. S. Aboueisha",
+        "A. Abulwfa",
+        "M. Abdelkareem",
+        "M. S. Odeh",
+        "P. Starr",
+        "H. Itoh",
+        "M. Moriyama",
+        "M. Funada",
+        "Y. Tampo"
+      ],
+      "url": "https://arxiv.org/abs/2612.12591v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-08",
+      "score": 8,
+      "tier": 1,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.11861v1",
+      "title": "Spectroscopy of TESS-selected hot variable stars",
+      "abstract": "We report spectral types for over 300 stars selected as candidate hot subdwarf stars and shown to be variable by data from the Terrestrial Exoplanet Survey Satellite (TESS). Atmospheric parameters determined from low dispersion spectrograms are provided for many of the targets. In our sample, we find 164 sdB stars, 77 sdB binaries, 21 cataclysmic variables, and small numbers of main sequence, white dwarf, sdO, sdOB and intermediate helium rich subdwarf stars. Several stars appear rather peculiar and are discussed in more detail; TIC 360220395, for example, appears to be an old planetary nebula nucleus.",
+      "authors": [
+        "H. L. Worters",
+        "D. Kilkenny",
+        "P. Németh",
+        "A. S. Baran",
+        "R. H. Ostensen"
+      ],
+      "url": "https://arxiv.org/abs/2612.11861v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-07",
+      "score": 8,
+      "tier": 1,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.12937v1",
+      "title": "A systematic test of redshift-dependent luminosity evolution in Type Ia supernovae",
+      "abstract": "The possible redshift evolution of the standardized Type Ia supernova absolute magnitude $M_B$ has important implications for the Hubble tension. However, its statistical significance and robustness remain uncertain. We investigate this possibility using the public SH0ES and Pantheon+ likelihood products, with full covariance propagation. For the coupled SH0ES R22 distance ladder ($0.0233<z_{\\rm HD}<0.15$), a linear drift yields $ε=-0.14\\pm0.24\\;\\mathrm{mag}\\,z^{-1}$ and $H_0=72.80\\pm1.08$ km/s/Mpc. These results remain consistent with constant $M_B$ across different redshift cuts and survey subsets. For the Pantheon+ sample ($z_{\\rm HD}>0.01$), we test three transition templates: a saturating ramp, an abrupt step, and a delayed ramp. Their low-$H_0$ global optima are strongly influenced by 62 light curves in $0.01<z_{\\rm HD}<0.015$. None of the templates reaches statistical significance after look-elsewhere calibration or familywise multiplicity control. Their signals also weaken when the peculiar-velocity dispersion is increased. Injection tests further show limited detection power ($42\\%$--$50\\%$) at the observed low-redshift transition scales. Within the adopted public data products, we find no significant evidence for $M_B$ evolution. These results highlight the sensitivity of transition signals to nearby supernovae and peculiar-velocity uncertainties. Caution is therefore warranted when invoking supernova luminosity evolution to explain the Hubble tension.",
+      "authors": [
+        "Jian Hu",
+        "Chen Wang",
+        "Yi Liu",
+        "Jianping Hu"
+      ],
+      "url": "https://arxiv.org/abs/2612.12937v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-08",
+      "score": 8,
       "tier": 1,
       "instrument": "RC400"
     },
@@ -81,6 +205,25 @@
       "url": "https://arxiv.org/abs/2612.10405v1",
       "category": "astro-ph.EP",
       "published": "2026-12-07",
+      "score": 6,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.12310v1",
+      "title": "Old But Fast: Rapidly Rotating M Dwarfs in Wide Binaries with a White Dwarf",
+      "abstract": "White dwarfs slowly cool over time, leading to a well-studied relationship between the age and temperature. A white dwarf in a wide binary provides an independent total age (cooling age plus progenitor main-sequence lifetime) for its companion, under the ansatz of coeval formation. In this work, we use these independent age estimates to test M dwarf gyrochronology. From the Gaia DR3 wide binary catalog of El-Badry et al. (2021), we derive WD total ages for 630 M dwarf-white dwarf pairs and search the TESS 120s light curves of 359 of them for rotation-induced starspot modulation. Each of 25 detections is vetted for contamination using TESS pixel-level analysis and ZTF photometry. A common false positive for a fast rotating single M dwarf is a tidally spun-up M dwarf in a tight binary. We test for binarity using Gaia DR4 epoch astrometry and radial velocities, TESS eclipses, plus a test for over-luminosity and RUWE. We measure strong rotation periods for 17 M dwarfs, falling into two groups. The first group consists of eight M dwarfs that rotate rapidly (P = 0.400-9.134 d) despite total white dwarf ages of 0.43-6.86 Gyr; six are single rotators and two reside in intermediate separation binaries (800-1000 days). These eight systems are in tension with current M dwarf spin-down models. The other nine M dwarfs are shown to be in a tight binary, whose periods reflect tidal synchronization rather than age, making them hierarchical triples with an outer white dwarf. These systems show that white dwarf binaries can test both gyrochronology and tidal theory in the M dwarf regime, where independent ages are scarce.",
+      "authors": [
+        "Rekha Mahadevan",
+        "David V. Martin",
+        "Viviane Kuss",
+        "Kesha Patel",
+        "Dake LaSala",
+        "Mercera Finger"
+      ],
+      "url": "https://arxiv.org/abs/2612.12310v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-08",
       "score": 6,
       "tier": 2,
       "instrument": "RC400"
@@ -158,20 +301,70 @@
       "instrument": "MK67 (future spec.)"
     },
     {
-      "arxiv_id": "2612.09189v1",
-      "title": "Relativistic Spin--Orbit Dynamics of Highly Oblique Exoplanetary Systems I: Cassini Equilibria and Separatrix-Mediated Transitions with a Fixed External Axis",
-      "abstract": "The large stellar obliquities observed in hot-Jupiter systems motivate studying how externally driven orbital precession alters stellar-spin dynamics. In the fixed-external-axis approximation, we use an orbit-averaged Hamiltonian with prescribed histories and no orbital back-reaction to examine leading-order post-Newtonian (PN) stellar-spin precession. Relativity shifts Cassini equilibria, the separatrix, and the center--saddle coalescence threshold; at $I=20^\\circ$ and $ε=0.048079$, the critical parameter shifts by $0.03372$. This changes the target island's parameter range but does not determine capture. We compare paired PN-off and PN-on calculations for controlled decreases in classical stellar-spin and external nodal precession, and for increased nodal precession. We distinguish first entry, continuous retention, recapture after exit, total final capture, and terminal libration about the target Cassini center. More entries need not yield more retained or terminally librating trajectories, and terminal libration does not establish a preceding capture. The relativistic change depends on $I$, $ε$, the evolving coefficients, their order, and the evolution time; the duration scans do not establish a universal monotonic rate dependence. The energy margin relative to the instantaneous saddle explains post-entry retention and escape, and phase-resolved integrations confirm recapture. The reported fractions are conditional on the chosen phase ensemble and controlled histories and are not occurrence rates for self-consistent planetary systems. Relativistic Cassini dynamics must therefore be assessed from the static phase-space structure, actual separatrix crossings, and terminal motion together; neither a critical-parameter shift nor terminal libration alone determines capture.",
+      "arxiv_id": "2612.13070v1",
+      "title": "Full-wave theory of Langmuir wave kinematics and spectral evolution in triangular plasma density cavities",
+      "abstract": "We present a rigorous full-wave analytical theory establishing that linear wave refraction within a shallow, perfectly symmetric triangular plasma density cavity adjoined on the right by a linear overdense shoulder acts as a highly efficient, deterministic source for backward-propagating Langmuir waves. For decades, negative-wavenumber Langmuir generation has been attributed either to stochastic wavenumber diffusion or to non-linear three-wave decay instabilities requiring mobile ions. However, first-principles Particle-in-Cell simulations by Thurgood and Tsiklauri (2016) demonstrate that backward waves emerge robustly inside localized plasma structures even when ion dynamics are completely frozen, indicating a purely linear wave refraction mechanism. By solving the frozen-ion Zakharov equations exactly across a triangular cavity, we transcend the limitations of classical ray tracing, which breaks down near the zero-wavenumber turning layer. The long-term multi-bounce evolution of bounded wave packets is investigated across the characteristic quasi-linear relaxation timescale established for uniform electron beam configurations in space plasmas. Tracking these repeated transits across the linear density walls reveals a systematic downward compression of the resonant boundary wavenumbers and an inward contraction of the classical turning point coordinates via cumulative non-adiabatic boundary phase-slippage. Crucially, the ratio of the maximum forward-to-backward spectral peak heights evolves from a highly directional, asymmetric unidirectional launch state at the initial bounce toward a quasi-symmetric spectral balance at the final bounce limit via cumulative non-adiabatic boundary phase-slippage and dispersive spectral redistribution. This provides a novel full-wave description of Langmuir wave transport and spectral evolution in inhomogeneous space plasmas.",
       "authors": [
-        "Ying Wang",
-        "Wei Sun",
-        "Hui Zhang"
+        "D. Tsiklauri"
       ],
-      "url": "https://arxiv.org/abs/2612.09189v1",
-      "category": "astro-ph.EP",
-      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.13070v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-08",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.12928v1",
+      "title": "Hot Spot Manifestation in Eclipsing Dwarf Nova Z Chamaeleontis",
+      "abstract": "We present results on the variability of the hot spot brightness in Z Cha, using data from the Transiting Exoplanet Survey et Satellite (TESS). Our analysis includes 17 TESS sectors, covering more than 9000 hours of observations. This provides a unique opportunity to study how the hot spot behaves during different activity states of Z Cha. We used Smak's eclipse light curve decomposition method to find the daily hot spot brightness during quiescence, five outbursts, and two superoutbursts. Our findings show that the hot spot contribution is higher in quiescence (20-25 per cent) than in outbursts (5 per cent). The hot spot variability during superoutbursts is more complex than during normal outbursts. Ultimately, these observational results confirm the enhanced mass transfer (EMT) model for dwarf nova systems.",
+      "authors": [
+        "B. Kirpluk",
+        "K. Bąkowska"
+      ],
+      "url": "https://arxiv.org/abs/2612.12928v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-08",
       "score": 4,
       "tier": 2,
       "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.12920v1",
+      "title": "Born to run: early-stage proto-brown dwarfs in $ρ$ Oph",
+      "abstract": "We present a near-infrared spectro-imaging survey using ERIS/SPIFFIER at the Very Large Telescope of nine young, faint Class 0/I brown dwarf and planetary-mass objects in the $ρ$ Ophiuchi Cloud Complex. The targets span Lynds Dark Nebulae with different gas densities, cloud structures, and star-formation activity, enabling an initial assessment of environmental effects on sub-stellar formation and early evolution. All targets show signatures of youth as evidenced by H$_{2}$ molecular outflows, [Fe~II] atomic jets, strong accretion and outflow activity, and high jet efficiencies. A strong negative correlation is found between the jet efficiencies and the bolometric luminosities among proto-brown dwarfs but is completely absent in the low-mass protostars. We identify the first simultaneous observation of a collimated, high-velocity jet overlapped on a wide-angle, low-velocity outflow, towards a proto-brown dwarf. The strong asymmetry of both components suggests the presence of a warped disc. Comparing the accretion properties of proto-brown dwarfs with protostars shows a relatively flat accretion-rate-luminosity relation, which supports a formation scenario via disc fragmentation. A notable case is ISO-Oph 150 that exhibits physical properties consistent with the disc fragmentation model. Objects located near relatively massive B/Be stars show spectra dominated by ionized lines, with ionized emission much stronger than standard jet/outflow and accretion diagnostics. These are probably cases of externally heated dense proto-brown dwarf cores that may have formed via photo-erosion. Our results highlight the importance of combining spectro-imaging diagnostics with competing formation scenarios to constrain the origin of sub-stellar and isolated planetary-mass objects.",
+      "authors": [
+        "B. Riaz",
+        "S. Goodwin",
+        "D. Stamatellos"
+      ],
+      "url": "https://arxiv.org/abs/2612.12920v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-08",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.11884v1",
+      "title": "The Galactic Phosphorus Survey. II. A Deficiency in Gaia-Enceladus-Sausage Stars",
+      "abstract": "Phosphorus (P) is a biochemically essential element, yet its cosmic origin remains poorly constrained owing to the scarcity of reliable stellar measurements. Dwarf galaxies provide an important test of P production because their distinct chemical enrichment histories and environments can produce abundance patterns that differ from those of the Milky Way. We present the first homogeneous study of P abundances in stars associated with the Gaia-Enceladus-Sausage (GES) system, compared with an in-situ Milky Way reference sample. Atmospheric parameters are determined through an iterative spectro-photometric approach and P abundances are measured from high-resolution near-infrared spectra using the P~I 10529.52~Å line. We find that GES stars tend to have lower [P/Fe] ratios than the in-situ sample, with differences of approximately $0.2$-$0.5$ dex over the metallicity range where the two populations overlap well ($-1.0 \\lesssim \\mathrm{[Fe/H]} \\lesssim -0.6$). Within the GES population, [P/Fe] generally increases toward lower [Fe/H].",
+      "authors": [
+        "Dionysios Gakis",
+        "Keith Hawkins",
+        "Zachary G. Maas",
+        "Christopher Sneden",
+        "Melike Afşar",
+        "Natalie R. Hinkel",
+        "Chenguang Sun",
+        "Wenwei Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.11884v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-07",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
     },
     {
       "arxiv_id": "2612.11414v1",
@@ -272,21 +465,19 @@
       "instrument": "MK67 (future spec.)"
     },
     {
-      "arxiv_id": "2612.09177v1",
-      "title": "Rotational regimes of magnetic field relaxation in newborn neutron stars and their gravitational-wave signatures",
-      "abstract": "We investigate the evolution of unstable poloidal magnetic field configurations in rotating neutron stars using three-dimensional general relativistic magnetohydrodynamic simulations, focusing on how rotation modulates the growth and saturation of the Tayler instability. We identify two distinct evolutionary regimes determined by the competition between the Alfvén crossing timescale and the rotation period. In the magnetically dominated regime, where the Alfvén timescale is shorter than the rotation period, the Tayler instability drives rapid field decay. The surviving field is a weak, poloidal-dominated configuration. In the rotationally dominated regime, the Coriolis force lengthens the instability timescale and differential winding amplifies the toroidal field to a level comparable to or exceeding the poloidal component, producing a long-lived, strongly axisymmetric configuration. The separation is also imprinted on the magnetic energy spectra, the harmonic content of the field, its helicity budget, and in stellar oscillation modes. The magnetically dominated regime is also the stronger gravitational wave emitter on dynamical timescales, with the instability exciting the stronger fundamental quasi-radial and quadrupole modes, their overtones, and rotationally supported inertial modes, and driving them into the nonlinear regime where phase-locked combination frequencies appear. These mode signatures make newly born magnetars promising targets for next-generation gravitational wave observatories.",
+      "arxiv_id": "2612.13063v1",
+      "title": "Lorentz invariance violation search with flaring active galactic nuclei observations of the first Large-Sized Telescope of CTAO",
+      "abstract": "Rapid variability in very-high-energy (VHE) astrophysical sources-such as pulsars, gamma-ray bursts (GRBs), and flaring active galactic nuclei (AGN)-provides a way to probe potential violations of Lorentz invariance (LIV). These effects can be explored through measurements of time delays in the arrival of VHE photons. However, a significant source of uncertainty arises from delays unrelated to LIV that may be introduced by some intrinsic emission processes within the sources. To mitigate this limitation, we aim to combine observations from multiple sources, located at different redshifts. In this work, we present the results of a uniform analysis applied to all AGN observations obtained with the first Large-Sized Telescope of the forthcoming Cherenkov Telescope Array Observatory (CTAO). Our study includes a systematic search for intra-night variability in archival datasets corresponding to nights with significant excess detections among selected targets. By combining these observations, we place constraints on the characteristic energy scales at which deterministic or stochastic LIV effects may occur.",
       "authors": [
-        "Raj Kishor Joshi",
-        "William Cook",
-        "Brynmor Haskell",
-        "Sebastiano Bernuzzi"
+        "Cyann Plard",
+        "Sami Caroff"
       ],
-      "url": "https://arxiv.org/abs/2612.09177v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.13063v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-08",
       "score": 4,
       "tier": 2,
-      "instrument": "MK67 (future spec.)"
+      "instrument": "RC400"
     },
     {
       "arxiv_id": "2612.10490v1",
@@ -305,23 +496,6 @@
       "score": 4,
       "tier": 2,
       "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.08761v1",
-      "title": "Design of a dedicated solar-occultation satellite for monitoring stratospheric solid aerosol injection",
-      "abstract": "Independent monitoring will be needed to detect and track stratospheric aerosol injection for solar radiation management. Monitoring requires distinguishing injected particles from a variable sulfate aerosol background. We develop requirements for a solar-occultation instrument for this purpose. The instrument combines visible and near-infrared channels (0.4-1.6 $μ$m) with a low-resolution spectrograph covering the mid-infrared from 7.8 to 13 $μ$m. Two spectral regions are needed because sulfate aerosol size changes mimic much of the visible signal expected from solid particles, whereas the mid-infrared lattice bands provide compositional information. Silica serves as the example material. For a reference silica layer, the modeled single-sounding 3$σ$ mass-equivalent sensitivity is a particle number density of about 0.11 cm$^{-3}$ (about 27 ng m$^{-3}$) in a 0.5-km shell at 20 km, equivalent to a global burden of about 0.12 Tg. A resident burden of 0.1 Tg of silica exerts a radiative forcing of only about -0.014 W m$^{-2}$, about a thirtieth of that of the 2022 Hunga eruption, so this sensitivity detects an injection program while its climate effect is still small. This conditional result follows from a joint gas-and-aerosol retrieval using an explicit covariance model. ACE-FTS residual spectra support the aerosol-separation method and constrain our error estimates. The ACE-FTS full-band null threshold is about 0.18 Tg in the same shell-equivalent convention, consistent with the corresponding mid-infrared-only model. We derive requirements for an uncooled long-wave infrared detector and examine spatial sensitivity. The design is not specific to silica. The same band contains a lattice resonance of calcite, dolomite, and alumina, with modeled sensitivities of about 0.2-0.8 Tg. Operational monitoring also requires a calibrated false-alarm rate and adequate sampling. (shortened)",
-      "authors": [
-        "Doron Kushnir",
-        "Amyad Spector",
-        "Mark Schoeberl",
-        "Yoav Lederer"
-      ],
-      "url": "https://arxiv.org/abs/2612.08761v1",
-      "category": "astro-ph.IM",
-      "published": "2026-12-05",
-      "score": 4,
-      "tier": 2,
-      "instrument": "MK67 (future spec.)"
     }
   ]
 }
