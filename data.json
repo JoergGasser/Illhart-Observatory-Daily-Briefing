@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-16T02:04:51Z",
+  "generated_utc": "2026-12-16T16:54:19Z",
   "date": "2026-12-16",
-  "total_fetched": 109,
-  "relevant_count": 25,
+  "total_fetched": 170,
+  "relevant_count": 39,
   "min_score": 3,
   "articles": [
     {
@@ -21,6 +21,68 @@
       "instrument": "RC400"
     },
     {
+      "arxiv_id": "2612.24882v1",
+      "title": "XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps",
+      "abstract": "OB stars live fast and furiously, shape galaxy evolution, trace star formation, and usually experience binary interaction. We present XPOB3, a catalog of OB-type stars in the Galactic Disk, built from Gaia DR3 XP spectrophotometry, parallaxes and 3D dust maps. We derive extinction, intrinsic brightness, color and distance, with data-driven templates. We calibrate and validate $T_{\\rm eff}$ empirically with SDSS-V, LAMOST and IACOB. We also estimate mass, age, and luminosity from single-star isochrones, but we flag binary star candidates, although OB binaries are difficult to detect with XP. Relative to SDSS-V, we are 95% pure and 96% complete above 12 kK, with disagreement concentrated at the definitional 10 kK boundary. Our catalog contains 1,035,489 OB-type stars, $\\sim$16$\\times$ bigger than the largest spectroscopic sample of Galactic OB stars to date, reaches $G=17.65$ and inherits the Gaia selection function. We provide highlights for the wide range of science our catalog will enable, from massive star evolution, to disk flaring, to star formation and supernova rates, to nearby OB associations. Binary-stripped helium stars more massive than 1.6 $M_\\odot$ should be bright enough to enter the catalog, so XPOB3 is the parent sample for a future search for Galactic stripped stars. Parameters for all 6,791,798 fitted stars are publicly available (doi:10.5281/zenodo.25023736; code: https://github.com/AlexanderLaroche/XPOB3), and we will apply our method to Gaia DR4.",
+      "authors": [
+        "Alexander Laroche",
+        "Joshua S. Speagle",
+        "Maria R. Drout"
+      ],
+      "url": "https://arxiv.org/abs/2612.24882v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-15",
+      "score": 10,
+      "tier": 1,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.23099v1",
+      "title": "bib: a browser interface to BPASS simple stellar populations",
+      "abstract": "We present bib, a web page and API for investigating simple stellar populations (SSPs) built from the Binary Population And Spectral Synthesis (BPASS) suite of stellar models. bib offers code-free investigation of the SSPs for quick-look research and pedagogical use. Post-processing of the spectral energy distributions (SEDs) and synthetic photometry can expedite observation feasibility checking and help demonstrate these astrophysical processes. All BPASS products available for each SSP (e.g. ionising photon rate, supernova rate and star counts) can be visualised and retrieved. A query form and REST API provide access routes to directly obtain specific population data.",
+      "authors": [
+        "J. D. Lyman",
+        "E. R. Stanway",
+        "C. M. Byrne",
+        "J. J. Eldridge"
+      ],
+      "url": "https://arxiv.org/abs/2612.23099v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-14",
+      "score": 10,
+      "tier": 1,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.24926v1",
+      "title": "SN2024kth, a fast-evolving suspected Type Ib/Ibn supernova",
+      "abstract": "We report on follow-up observations of SN2024kth, a fast-evolving transient identified in the Zwicky Transient Facility (ZTF) data stream. We find its redshift to be $z = 0.0672$, and its peak $g$-band absolute magnitude to be $M_g \\simeq -19.0$ mag. It rose to peak and faded to half maximum in $\\sim 6$ days, and was blue at peak ($g-r \\sim -0.3$ mag) but quickly became redder post-peak. Spectroscopic follow-up revealed a P-Cygni HeI$λ$5876 feature. We conclude that it is either a fast Type Ib or Type Ibn supernova. This event highlights the importance of rapid spectral follow-up to eliminate false positives which could contaminate LFBOT samples and affect rate calculations.",
+      "authors": [
+        "Zoë McGrath",
+        "Daniel A. Perley",
+        "Anna Y. Q. Ho",
+        "Anjasha Gangopadhyay",
+        "Jesper Sollerman",
+        "Aleksandra Bochenek",
+        "Tracy X. Chen",
+        "Michael W. Coughlin",
+        "Steven L. Groom",
+        "K-Ryan Hinds",
+        "Mansi Kasliwal",
+        "Hanindyo Kuncarayakti",
+        "Keiichi Maeda",
+        "Ashish A. Mahabal",
+        "Reed Riddle",
+        "Jacob L. Wise"
+      ],
+      "url": "https://arxiv.org/abs/2612.24926v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-15",
+      "score": 10,
+      "tier": 1,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
       "arxiv_id": "2612.22560v1",
       "title": "Optical IFU spectroscopy of the galaxy NGC 5408: Another case study for the nebular He\\,{\\sc ii}$λ$4686 problem",
       "abstract": "(Abridged) The presence of high-excitation nebular lines such as He {\\sc ii}$λ$4686 or [Ne\\,{\\sc v}] $λ$3426 in the spectra of metal-poor, star-forming galaxies (SFGs) indicates high-energy sources still play an important role in their ionization budget. Shocks, Wolf-Rayet (WR) stars or populations of Ultraluminous X-ray sources (ULXs) and/or X-ray binaries have all been proposed as this missing high-energy source, but no consensus has yet been reached. The nearby, metal-poor ($\\sim20$\\%$Z_\\odot$), blue compact dwarf galaxy NGC 5408 hosts one of the most well-studied ULXs while undergoing vigorous star formation, providing an ideal testbed to examine the so-called nebular He {\\sc ii} problem. We present MUSE IFU observations of NGC 5408 in order to investigate the main sources of ionization responsible for its He {\\sc ii}$λ$4686 emission. Through spatially-resolved diagnostics, we disentangle and quantify the various contributions to the nebular He {\\sc ii}$λ$4686 due to a variety of high-energy sources. The bulk of the nebular He {\\sc ii}$λ$4686 ($\\sim$40\\%) is spatially coincident with WR stars. The ULX itself powers an HeIII region extending $\\sim$30 pc, but contributing only $\\sim$2\\% to the total nebular He {\\sc ii}$λ$4686. We also identify two supernova remnants, but their contribution to the total He\\,{\\sc ii}$λ$4686 is $\\lesssim3$\\%; their shock velocities are lower than the limits necessary to produce substantial He {\\sc ii}$λ$4686. We also discover an intriguing faint X-ray source (X--2), which, partially aided by WR stars, contributes a remarkable $\\sim$25--27\\% to the total He {\\sc ii}$λ$4686 emission, even more than the bona fide ULX. We also find that in NGC 5408, the X-rays are not correlated with the He {\\sc ii}$λ$4686 nebular emission.",
@@ -35,6 +97,56 @@
       "category": "astro-ph.HE",
       "published": "2026-12-14",
       "score": 10,
+      "tier": 1,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.24772v1",
+      "title": "Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability",
+      "abstract": "Core-collapse supernovae emit most of the gravitational binding energy liberated during collapse as neutrinos, making the neutrino burst one of the most direct probes of the central engine of stellar collapse. This review summarizes the current understanding of supernova neutrino emission from collapse through protoneutron-star cooling, with emphasis on the physical ingredients that determine the source-frame luminosities, spectra, and temporal structure of the signal. We discuss how microphysical opacities, radiation transport, finite-temperature nuclear physics, multidimensional hydrodynamics, accretion, and remnant evolution shape the neutronization, accretion, and cooling phases. The dependence of these features on progenitor structure, the equation of state (EOS), simulation dimensionality, and compact-remnant properties is reviewed with an eye toward observable diagnostics. Flavor conversion is treated as an uncertainty in the mapping from source-frame emission to Earth-frame fluxes and detector event rates, and must be propagated through signal interpretation and inference. We also assess observability with terrestrial detectors, low-latency burst alerts, detector-level forward modeling, and the scientific reach of a future Galactic event. Late-time light curves receive particular attention because they connect protoneutron-star cooling to constraints on remnant mass, radius, total emitted neutrino energy, and dense-matter physics; with suitable external priors, they may also constrain the distance, provided that detector response and backgrounds are modeled consistently. High-statistics multi-detector data, together with improved three-dimensional simulations and explicit treatment of theory and detector systematics, could make supernova neutrinos a quantitative probe of stellar collapse, explosion physics, and neutron-star formation.",
+      "authors": [
+        "Yudai Suwa"
+      ],
+      "url": "https://arxiv.org/abs/2612.24772v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-15",
+      "score": 8,
+      "tier": 1,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.24513v1",
+      "title": "Accretion disc evolution during transition from high to low state in dwarf nova V1504 Cyg seen in fast variability observed by Kepler and disc instability simulations",
+      "abstract": "We studied the time evolution of the characteristic break frequency fb of the optical fast variability of the dwarf nova V1504 Cyg during transition from outburst to the quiescence. This complements previous work where time evolution of fb was tracked in nova-like system MV Lyr during transition from high to low optical state. Both unique tracks of frequency evolution were possible thanks to high cadence and high quality data with a long time span from Kepler spacecraft. We divided the outburst light curve into small segments and using frequency and time domain methods we measured fb of the fast variability. We studied the evolution of fb during transition from high to low optical state and using numerical simulations of the disc instability we searched for fb sources. The fb shows a two-stage evolution. At the top of the outburst it has values around log(fb/Hz) = -3. It jumps first to log(fb/Hz) = -2.72 and subsequently decreases smoothly to approximately log(fb/Hz) = -3.38. Probably two sources are at work during this two step process. First the hot disc before the cooling front is the probable source of fb. After the outburst maximum, fb evolution follows the radial position of the cooling front. After the evaporation starts, fb continues to follow the radial position of the inner disc edge. This points towards the cool disc or its inner edge as a source. Alternatively, a different source localised within the disc but not reaching the white dwarf (e.g. accretion stream overflow) and radiating on the thermal time scale is possible, but such a structure is still unknown. Finally, while fb decreases in the dwarf nova V1504 Cyg except the outburst maximum, it increases in the nova-like MV Lyr during the transition from optical high to low state. This suggests a different physical origin, or different disc evolution in the two different sub-classes of cataclysmic variables.",
+      "authors": [
+        "A. Dobrotka",
+        "M. Kimura",
+        "S. Adámek",
+        "J. Magdolen",
+        "H. Negoro"
+      ],
+      "url": "https://arxiv.org/abs/2612.24513v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-15",
+      "score": 8,
+      "tier": 1,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.23974v1",
+      "title": "The Magnetic Evolution of Pre-Main-Sequence Stars from 1 Myr to the Main Sequence: Empirical Trends in Field Strength, Structure, and Rotation",
+      "abstract": "We present the largest homogeneous sample of surface magnetic field measurements to date, derived from high-resolution IGRINS H- and K-band spectra and magnetized radiative-transfer models. Our sample contains 933 stars, 499 of them young stars and 409 main-sequence field dwarfs, spanning 0.1-1.3 $M_\\odot$ and evolutionary stages from ~1 Myr to the zero-age main sequence. By combining the measured magnetic fields with stellar masses, ages, rotation periods, and convective turnover times, we trace the emergence of the magnetism-rotation relation across the pre-main sequence. At fixed mass, field strengths rise during the pre-main sequence, from characteristic values of ~1 kG to ~2-4 kG at a mass-dependent age. Stars at or near the main sequence have weaker fields, particularly the slow rotators, as expected once the unsaturated Rossby regime develops. This decline represents an evolutionary contrast between pre-main-sequence and main-sequence stars. Among stars younger than ~10 Myr, $\\langle B\\rangle$ shows no significant dependence on Rossby number or stellar mass. After 10 Myr, higher-mass stars move to larger Rossby numbers and reach the unsaturated regime first. The saturated and unsaturated magnetism-Rossby branches emerge gradually between ~10 and 30 Myr and are well established among stars at or near the ZAMS. Young stars older than 30 Myr and main-sequence field dwarfs follow the $\\langle B\\rangle$-Ro relation of main-sequence M dwarfs measured with CARMENES. We also test the energy-flux dynamo scaling of Christensen et al. (2009) and find that it reproduces the rise of the field of the saturated stars. These results suggest an evolutionary history in which the characteristic strength of the magnetic field is set mainly by the stellar structure and convective power, while rotation only becomes the dominant regulator after substantial contraction and internal structural evolution.",
+      "authors": [
+        "Facundo Pérez Paolino",
+        "Lynne A. Hillenbrand",
+        "Jeffrey S. Bary",
+        "Matthew K. Browning",
+        "Erica Sawczynec"
+      ],
+      "url": "https://arxiv.org/abs/2612.23974v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-15",
+      "score": 8,
       "tier": 1,
       "instrument": "MK67 (future spec.)"
     },
@@ -56,6 +168,20 @@
       "instrument": "RC400"
     },
     {
+      "arxiv_id": "2612.23154v1",
+      "title": "Why neutrino intensity interferometry does not work",
+      "abstract": "Intensity interferometry infers the size of a source from pairs of emitted particles detected close to each other. It is used with photons, to measure stellar radii, and in particle collisions, to measure the sizes of interaction regions. With neutrinos, it has been proposed as a way to measure proto-neutron stars in supernovae, to locate anomalies in nuclear reactors, and to test whether neutrinos are Majorana fermions. We show that neutrino intensity interferometry is not viable with any known source or detector. Far too few pairs of detected neutrinos interfere, for two reasons. First, neutrinos are fermions, so a source emits at most one into each quantum state. Second, neutrinos interact weakly, so a detector records only a minuscule fraction of those that cross it. As a result, each detected neutrino interferes, on average, with far fewer than one other detected neutrino, regardless of neutrino mass, wave-packet spreading, and oscillations. A supernova 10 kpc away would yield about $10^{-13}$ pairs of neutrinos that interfere in Hyper-Kamiokande, $10^{17}$ times fewer than previously estimated. The Sun, reactors, the atmosphere, and accelerators yield far fewer. A viable measurement is unfeasible: it would require a detector with the mass of the Earth.",
+      "authors": [
+        "Mauricio Bustamante"
+      ],
+      "url": "https://arxiv.org/abs/2612.23154v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-14",
+      "score": 8,
+      "tier": 1,
+      "instrument": "RC400"
+    },
+    {
       "arxiv_id": "2612.22743v1",
       "title": "Superoperator Approach to the Theory of Hot Nuclei and Astrophysical Applications: II. Electron Capture in Stars",
       "abstract": "Electron capture on nuclei plays an essential role in the core-collapse dynamics of massive stars that explode as supernovae. We propose a new, thermodynamically consistent method for calculating rates and cross sections for electron capture on hot nuclei in stellar environments. The method is based on the quasiparticle random-phase approximation extended to finite temperature within the superoperator formalism. Using $^{54,56}$Fe as examples of iron-group nuclei, we show that our treatment of thermal effects yields a stronger temperature dependence of both rates and cross sections than shell-model calculations predict. For neutron-rich nuclei with $N\\approx50$, we examine the combined effects of temperature and pairing correlations on the unblocking of Gamow--Teller transitions in the GT$_+$ channel. We show that thermal effects unblock low-energy GT$_+$ transitions. This thermal unblocking, together with contributions from forbidden transitions, allows electron capture on neutron-rich nuclei to continue during the late stages of collapse.",
@@ -66,6 +192,22 @@
       "url": "https://arxiv.org/abs/2612.22743v1",
       "category": "astro-ph.SR",
       "published": "2026-12-14",
+      "score": 8,
+      "tier": 1,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.24814v1",
+      "title": "Going beyond next-to-leading order: quantifying uncertainties in the Fermi liquid description of dense nuclear matter",
+      "abstract": "Fermi liquid theory provides a description of degenerate fermionic matter at low temperature. In this work, we extend the Sommerfeld expansion of Fermi liquid theory in temperature from next-to-leading order to next-to-next-to-leading order, allowing us to access enough orders to perform uncertainty quantification on the series. We apply this extended prescription to a beyond mean field theory equation of state, and quantify the uncertainties from all missing higher orders by employing the BUQEYE truncation error model to the entropy density. This produces statistically rigorous, order-by-order uncertainties that can then be propagated to subsequently computed thermal properties; to demonstrate this we calculate the thermal energy. We compare our results with those of the full two-loop mean field calculation as a proof-of-principle of our workflow, establishing the regime of validity in baryon density and temperature of the temperature expansion within the BUQEYE model. To improve the convergence of Fermi liquid theory at high temperatures relevant for supernovae and neutron star merger calculations, we apply the Borel resummation method to the series, again assessing the truncation error via the BUQEYE model, yielding rigorous uncertainty estimates for the entire neutron star core up to temperatures of 40 MeV.",
+      "authors": [
+        "Alexandra C. Semposki",
+        "Sudhanva Lalit",
+        "Mia L. Kumamoto"
+      ],
+      "url": "https://arxiv.org/abs/2612.24814v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-15",
       "score": 8,
       "tier": 1,
       "instrument": "RC400"
@@ -102,6 +244,24 @@
       "score": 8,
       "tier": 1,
       "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.24397v1",
+      "title": "Weighing a young pulsar and its Be companion with Gaia DR4, VLBI, and pulsar timing",
+      "abstract": "The eccentric gamma-ray binary PSR B1259-63/LS 2883 pairs a young, non-recycled pulsar with a rapidly rotating Be star. Their dynamical masses test models of rotating massive-star atmospheres, binary evolution, and neutron-star birth masses, but pulsar timing and radio astrometry track only the pulsar and leave the mass ratio and individual masses degenerate. We jointly fit Gaia DR4 epoch astrometry of LS 2883 and published VLBI positions of the pulsar, holding the pulsar timing orbit fixed and accounting for the Gaia parallax zero-point correction. Measuring both reflex orbits yields the mass ratio and inclination, which together with the timing mass function give both component masses. We obtain $M_\\star = 13.8^{+1.2}_{-1.1}\\,M_\\odot$ for LS 2883 and $M_{\\rm p} = 1.37^{+0.15}_{-0.14}\\,M_\\odot$ for the pulsar, with mass ratio $10.10^{+0.81}_{-0.70}$, inclination $149.25^{+0.97}_{-0.99}{}^\\circ$, and distance $2.226^{+0.055}_{-0.053}$ kpc. The largest identified systematic, the tentative Gaia parallax zero-point, shifts both masses by 7-8% and the distance by 3% for a $\\pm 0.015$ mas change. LS 2883 lies near the low-mass end of late-O dwarfs, well below the earlier spectroscopic estimate, yet its published luminosity, rescaled to this distance, is comparable to a $17\\,M_\\odot$ dwarf. The joint orbit predicts a stellar radial-velocity semi-amplitude of $4.59 \\pm 0.34$ km s$^{-1}$. Independent of the disc-veiled spectroscopic surface gravity, this mass and distance constrain rotating-atmosphere and SED models of a Be star in a post-supernova binary, including whether its high luminosity arises from disc emission, rapid rotation, or mass transfer from the pulsar progenitor. The mass of the young, non-recycled pulsar approximates its birth mass and lies within core-collapse predictions. The predicted radial-velocity amplitude sets the precision required for future optical spectroscopy.",
+      "authors": [
+        "J. Moldón",
+        "M. Ribó",
+        "J. C. A. Miller-Jones",
+        "A. T. Deller",
+        "P. Ramos"
+      ],
+      "url": "https://arxiv.org/abs/2612.24397v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-15",
+      "score": 7,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
     },
     {
       "arxiv_id": "2612.21868v1",
@@ -307,6 +467,44 @@
       "instrument": "MK67 (future spec.)"
     },
     {
+      "arxiv_id": "2612.24871v1",
+      "title": "Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral",
+      "abstract": "The elevated Bond albedo and flat panchromatic transmission spectrum of the benchmark sub-Neptune GJ 1214 b present a challenge that aerosol models have struggled to simultaneously explain. Here, we study how microphysical clouds, hazes, and their interactions shape the reflected light of warm sub-Neptunes, using a grid of coupled cloud-haze CARMA simulations spanning a wide range of metallicities, haze production rates, vertical mixing strengths, and cloud-haze interaction strengths. Weak vertical mixing promotes haze coagulative growth to large particle sizes, producing higher single scattering albedos that elevate the near-infrared geometric albedo. We demonstrate that the phase integral $q$, which relates the geometric and spherical albedos and is often neglected, reaches $q \\gtrsim 1.5$ across aerosol-rich sub-Neptune atmospheres in our grid; neglecting it systematically underestimates the Bond albedo. Accounting for $q$, we show that GJ 1214 b's observed Bond albedo of $\\sim$0.45 is reproducible with standard Titan-like tholin optical properties, without invoking a \"maximally reflective\" haze, for $3000\\times$ solar metallicity atmospheres with moderately weak vertical mixing and haze production rates of $10^{-11}$ to $10^{-10}$ g cm$^{-2}$ s$^{-1}$, though in general the Bond albedo does favor hazes that scatter efficiently near 1 $μ$m, where the host star's emission peaks. For the same reason, cloud-haze interactions, which mainly elevate the optical geometric albedo, are sub-dominant for GJ 1214 b. The models simultaneously fit GJ 1214 b's panchromatic transmission spectrum, strengthening the case for an extremely metal-rich atmosphere and highlighting the importance of aerosol microphysics for interpreting sub-Neptune observations.",
+      "authors": [
+        "Vighnesh Nagpal",
+        "Maria E. Steinrueck",
+        "Diana Powell",
+        "Peter Gao",
+        "Caroline Piaulet-Ghorayeb",
+        "Natasha E. Batalha"
+      ],
+      "url": "https://arxiv.org/abs/2612.24871v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-15",
+      "score": 4,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.23675v1",
+      "title": "Astrometric Analysis of Observations of Near-Earth Asteroid 2025~FA22 During its Earth Close Approach",
+      "abstract": "This paper presents the results of an astrometric analysis of observations of the Apollo-group near-Earth asteroid 2025 FA22 during its close approach to Earth in September 2025. As part of the 7th IAWN campaign, the authors obtained 139 own topocentric astrometric positions of the asteroid from observations carried out at four sites: Mykolaiv Astronomical Observatory (code 089), Kyiv Comet Station (585), and Shanghai Astronomical Observatory (SHAO) stations in Chile (X08) and Lishan (O85). The part of observations, particularly during the maximum angular velocity of the object, was obtained with RDS CCD technique. The average precision of our observations was 0.14\" in RA and 0.15\" in Dec. Based on the complete MPC dataset (3,326 observations from 133 stations covering an observational arc from 2012 to 2025), the distribution of (O-C) residuals relative to the JPL orbit solution was analyzed both in equatorial coordinates and in a frame aligned with the object's apparent motion (along-track, AT; cross-track, CT). The residual distribution was found to be significantly non-Gaussian, exhibiting high skewness and kurtosis. The RA component deviates more strongly from a normal distribution than Dec, which is likely attributable to the projection geometry of the asteroid's rapid apparent motion onto equatorial coordinates during the close encounter. Timing offsets were assessed for stations observing the asteroid during the close approach when its angular rate was high (more than 60\"/min). The derived timing offsets spanning a range from -2.6 to +0.5 s, with more than eighty percent are negative. The timing offset for two of our observing sites was minimal: -0.11s for 089 and 0.00s for X08. This result supports the assumption that a substantial fraction of the detected timing errors is attributable to hardware latencies and systematic effects in the recording of observation epochs.",
+      "authors": [
+        "Nadiia Maigurova",
+        "Anton Pomazan",
+        "I. Kulyk",
+        "L. Bondarchuk",
+        "Yu. Protsyuk",
+        "Ya. Romanyuk"
+      ],
+      "url": "https://arxiv.org/abs/2612.23675v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-15",
+      "score": 4,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
       "arxiv_id": "2612.22823v1",
       "title": "Starspots reveal spin-orbit alignment in binaries",
       "abstract": "The formation and subsequent evolution of a binary system is encoded in part by stellar obliquity: the angle between a star's spin and its companion's orbit. Tides can only realign the closest pairs, which suggests that pairs formed from one rotating disk should be aligned, and pairs with moderate separations that form in a turbulent cloud may not be aligned. Measuring stellar obliquities usually requires spectroscopy or asteroseismology of each star, which limits samples to ~10^3 binaries, most of which are hotter than the Sun. Whether the spins of cool stars in binaries are aligned with their orbits has not been tested in large samples. Here we show that cool main-sequence stars in face-on orbits are less often detected as spotted rotational variables, and they vary less than stars in edge-on orbits. Among ~10^6 binaries in Gaia DR4, we find that stars in face-on orbits are 14% less often detected as spotted variables, and 10% quieter when they are, than stars of the same color, magnitude, parallax and orbit significance in edge-on orbits. This is expected if spins are aligned with orbits: a star in a face-on orbit is then seen near its pole, where spots barely modulate its light. We confirm this result is more significant for systems with well-characterised orbits, and it expectantly disappears when inclinations are shuffled among matched stars. Gaia DR4 enables population-level inference of spin--orbit alignment in cool stars using only photometry.",
@@ -336,6 +534,39 @@
       "score": 4,
       "tier": 2,
       "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.24580v1",
+      "title": "A Machine Learning Approach to Meteorite Spectral Classification",
+      "abstract": "Linking asteroid reflectance spectra to mineralogically characterized meteorite analogs offers a path toward an asteroid classification grounded in composition rather than spectral similarity alone. Previous machine-learning work demonstrated the feasibility of this approach using eight broad meteorite groups. Here, we investigate whether newer methods can resolve finer distinctions among spectrally similar meteorite groups, thereby providing a foundation for more mineralogically specific classification of asteroid spectra in future work. Our curated dataset comprises 1,310 spectra from the RELAB database, interpolated over 0.34-2.495 $μ$m, normalized at 0.80 $μ$m, and assigned to 16 groups. We first reproduce the established 8-group classification before evaluating the more detailed 16-group framework. We compare four classical discriminant models, four modern machine-learning baselines, and three variants of the Random Convolutional Kernel Transform (ROCKET). To address class imbalance, principal component analysis (PCA)-based augmentation and the Synthetic Minority Oversampling Technique (SMOTE) are applied exclusively to the training folds within a five-fold cross-validation framework, thereby preventing data leakage. For the 16-group classification, standard ROCKET combined with PCA-based augmentation achieves the best performance, with a balanced accuracy of 0.812. This result exceeds the best classical-model balanced accuracy of 0.738 and demonstrates the value of random convolutional features for distinguishing mineralogically similar meteorite groups based on localized absorption features and continuum slopes. The resulting framework provides a more detailed alternative to broad meteorite groupings and a foundation for future evaluation using asteroid spectra.",
+      "authors": [
+        "Tanish Parida",
+        "Sulagna Saha",
+        "Thomas H. Burbine",
+        "M. Darby Dyar"
+      ],
+      "url": "https://arxiv.org/abs/2612.24580v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-14",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.24892v1",
+      "title": "Stellar Rotation in Open Clusters: Exploring Rotational Properties in 20 Clusters with Different Ages and Metallicities",
+      "abstract": "Open clusters (OCs) provide powerful benchmarks for investigating stellar rotation and its dependence on both age and chemical composition. In this study, we present a systematic analysis of the rotational properties of 20 OCs spanning a wide range of ages (~4 Myr to 2.5 Gyr) and metallicities ($-0.47 \\le \\mathrm{[Fe/H]} \\le +0.14$ dex). This analysis combines spectroscopic projected rotational velocities ($v \\sin i$; Gold Group, 834 stars) with equatorial velocities ($V_{\\mathrm{eq}}$; Silver Group, 993 stars) derived from photometric rotation periods ($P_{\\mathrm{rot}}$). Cross-validation against four benchmark clusters having both diagnostics (Blanco 1, the Hyades, the Pleiades, and Praesepe) confirms that the photometric $V_{\\mathrm{eq}}$ scale is statistically consistent with spectroscopic $v \\sin i$ measurements once geometric $\\sin i$ projection ($\\langle \\sin i \\rangle = π/4$) and observational uncertainties are accounted for. Across the sample, stellar age is the dominant parameter governing rotational evolution: the broad velocity dispersion observed in young clusters (~5-20 Myr) progressively converges onto tight, mass-dependent slow-rotator sequences by intermediate and older ages (~0.1-2.5 Gyr). Using a fixed-color regression and Monte Carlo uncertainty analysis of F/G dwarfs ($0.75 \\le (G_{\\mathrm{BP}} - G_{\\mathrm{RP}})_0 \\le 1.05$ mag), we find no dependence of the observed stellar rotational properties on metallicity within the uncertainties. Thus, within the metallicity baseline and ~0.1 dex abundance uncertainties of the current cluster sample, age-dependent magnetic braking and structural transitions across the Kraft break dominate over any detectable secondary metallicity trend.",
+      "authors": [
+        "Ahmet Usta",
+        "Cenk Kayhan",
+        "Inci Akkaya-Oralhan"
+      ],
+      "url": "https://arxiv.org/abs/2612.24892v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-15",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
     },
     {
       "arxiv_id": "2612.22222v1",
@@ -379,6 +610,22 @@
       "url": "https://arxiv.org/abs/2612.21605v1",
       "category": "astro-ph.SR",
       "published": "2026-12-14",
+      "score": 4,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.24172v1",
+      "title": "Open Data from LIGO, Virgo, and KAGRA through the End of the Fourth Observing Run",
+      "abstract": "This paper describes open data from the LIGO, Virgo, KAGRA, and GEO 600 network of gravitational-wave observatories. Data and analysis results are made publicly available through the Gravitational Wave Open Science Center (GWOSC) with a focus on the addition of data from the third part of the fourth observing run (O4c) collected from 28 January 2025 to 18 November 2025. The public data includes calibrated strain time series from LIGO and Virgo detectors, as well as LIGO data from additional channels used for noise subtraction and detector characterization. New analysis data products in the online GWOSC release associated with version 6.0 of the Gravitational-Wave Transient Catalog are also in the release.",
+      "authors": [
+        " The LIGO Scientific Collaboration",
+        " the Virgo Collaboration",
+        " the KAGRA Collaboration"
+      ],
+      "url": "https://arxiv.org/abs/2612.24172v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-15",
       "score": 4,
       "tier": 2,
       "instrument": "RC400"
