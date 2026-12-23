@@ -1,10 +1,25 @@
 {
-  "generated_utc": "2026-12-22T13:44:09Z",
-  "date": "2026-12-22",
-  "total_fetched": 86,
-  "relevant_count": 19,
+  "generated_utc": "2026-12-23T13:25:17Z",
+  "date": "2026-12-23",
+  "total_fetched": 149,
+  "relevant_count": 26,
   "min_score": 3,
   "articles": [
+    {
+      "arxiv_id": "2612.35576v1",
+      "title": "A Search of Rubin Observatory Data for Ultrafast Rotators That Violate the Loeb Barrier",
+      "abstract": "Rubin data reveal candidate kilometer-sized asteroids rotating in minutes. Loeb (2026) took iron strength as the ceiling on the tension-limited spin of natural bodies and named it the Loeb Barrier. An elastic sphere of diameter D and rotation period P crosses the barrier when D/(0.69 km)>P/(1 min) for rock with flaws shorter than 0.64 m (weak barrier; 1 MPa, 2000 kg m^-3) and D/(6.96 km)>P/(1 min) for iron (strong barrier; 400 MPa, 7800 kg m^-3). Rubin's 30 s exposures keep half a double-peaked amplitude only above 1.14 km (weak barrier) and 11.54 km (strong). Within 4.6 Gyr, Yarkovsky-O'Keefe-Radzievskii-Paddack (YORP) spin-up brings rocky bodies at 2.5 au to the weak barrier only below D=4.68 to 12.06 km and iron bodies to the strong one below 0.29 km. No known 1 to 20 km rotator clearly crosses either barrier: as a dark sphere, (491384) 2012 BZ145 needs 0.77 MPa, and 2025 MN45 needs 1.16 MPa if as elongated as its light curve implies. If its 4.18 min period holds, 491384 needs a surface tougher than chondrites or a weak shell over a tougher core. Searches of 19,398 asteroids in Rubin Data Preview 2 (DP2), 22,451 in its prompt-pipeline photometry and 1652 in the live survey recovered six published fast rotators; no candidate violator survived vetting. DP2 completeness is 7.59% to 15.26% on the weak barrier and at most 1.92% on the strong. A confirmed strong-barrier violator larger than a few kilometers would need a higher strength-to-density ratio than iron and a spin-up path other than YORP.",
+      "authors": [
+        "Omer Eldadi",
+        "Abraham Loeb"
+      ],
+      "url": "https://arxiv.org/abs/2612.35576v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-21",
+      "score": 12,
+      "tier": 1,
+      "instrument": "RC400"
+    },
     {
       "arxiv_id": "2612.35463v1",
       "title": "A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf",
@@ -39,6 +54,42 @@
       "score": 10,
       "tier": 1,
       "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.35671v1",
+      "title": "Tracing two young pulsars back to their stellar nurseries. Dynamical masses and kinematic ages of PSR B1259-63 and PSR J2032+4127 from Gaia DR4 and pulsar timing",
+      "abstract": "Young pulsars in binaries with massive companions provide rare probes of neutron-star (NS) birth masses and the supernovae that formed them. By combining Gaia astrometry of the companion star with pulsar timing, we can dynamically measure the masses of both components and use their present-day kinematics to investigate their formation. We determined the masses of the two young pulsar--Be star binaries PSR B1259-63/LS 2883 and PSR J2032+4127/MT91 213 through a joint fit of Gaia DR4 epoch astrometry and pulsar-timing orbits, supplemented by published VLBI astrometry for PSR B1259-63. We obtained $M_\\mathrm{NS} = 1.46^{+0.16}_{-0.15}\\,\\mathrm{M}_\\odot$ and $M_\\star = 14.4^{+1.3}_{-1.2}\\,\\mathrm{M}_\\odot$ for PSR B1259-63/LS 2883, and $M_\\mathrm{NS} = 1.94^{+0.29}_{-0.19}\\,\\mathrm{M}_\\odot$ and $M_\\star = 16.6^{+4.3}_{-2.6}\\,\\mathrm{M}_\\odot$ for PSR J2032+4127/MT91 213. The mass of PSR J2032+4127 places it in the high-mass tail of the observed NS mass distribution. Using their DR4 kinematics, we traced both binaries back to their proposed birth regions, UBC 525 in the larger Cen OB1 association and Bica 2 in the core of Cyg OB2. They move at projected velocities of approximately 30 km/s relative to these regions and reached their closest approach about 0.3 and 0.2 Myr ago, respectively. These kinematic flight times are consistent with the pulsars' characteristic ages. We further show that symmetric mass loss from a circular pre-supernova orbit cannot reproduce the observed orbits and projected velocities of either binary, pointing to natal kicks or eccentric pre-supernova orbits. The measured masses, orbital parameters, and kinematic constraints provide the basis for a detailed reconstruction of the supernovae and the progenitor binary systems.",
+      "authors": [
+        "Johanna Müller-Horn",
+        "Sahar Shahaf",
+        "Hans-Walter Rix",
+        "Casey Lam",
+        "Cheyanne Shariat",
+        "Kareem El-Badry",
+        "Tom Maccarone",
+        "Ilya Mandel"
+      ],
+      "url": "https://arxiv.org/abs/2612.35671v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-21",
+      "score": 8,
+      "tier": 1,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.35582v1",
+      "title": "Weighing neutron stars and white dwarfs in wide accreting binaries",
+      "abstract": "Neutron-star masses probe cold matter at several times nuclear density and the supernovae that form them, and white-dwarf masses decide whether accreting white dwarfs explode as type Ia supernovae. Precise masses come mostly from short-period binaries with measurable inclinations, yet many accreting neutron stars and white dwarfs orbit Be stars or red giants with periods of months to years. There only the companion star's velocity or the pulsar's orbit is measurable, so compact-object masses have been assumed or modelled. Here we use Gaia epoch astrometry to trace the companion star's orbit on the sky in fourteen such binaries, giving the first astrometric masses for their compact objects. The masses, validated on interferometric and eclipsing binaries, show that the best-measured accreting neutron stars remain near their birth masses (1.3-1.4 M$_\\odot$). The companions of at least three $γ$ Cassiopeiae stars are lighter than any precisely weighed neutron star. The white-dwarf mass of the overdue recurrent nova T Coronae Borealis (1.23 M$_\\odot$) lies below near-Chandrasekhar model predictions. This first demonstration establishes astrometry as a way to weigh compact objects in wide accreting binaries, which future Gaia data will extend to population level.",
+      "authors": [
+        "Sayantan Bhattacharya",
+        "Sudip Bhattacharyya"
+      ],
+      "url": "https://arxiv.org/abs/2612.35582v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-21",
+      "score": 8,
+      "tier": 1,
+      "instrument": "RC400"
     },
     {
       "arxiv_id": "2612.34123v1",
@@ -89,21 +140,26 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.32422v1",
-      "title": "Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness",
-      "abstract": "The diffuse supernova neutrino background (DSNB) probes stellar core collapses across cosmic history. Motivated by the recent Super-Kamiokande (SK) DSNB indication, we investigate systematically how the DSNB input ingredients shape the DSNB. We explore 10,800 model combinations of binary stellar population synthesis, core-collapse outcome criteria, core-collapse neutrino modeling, and other inputs. Our fiducial electron antineutrino DSNB flux of 3.8 cm^{-2} s^{-1} over 13.3-35 MeV is in close proximity to the SK best-fit indication. When varying inputs individually around our fiducial model, only a higher maximum proto-neutron star mass or a higher core-collapse rate raises the flux above the $1σ$ interval of the SK indication. No input by itself lowers the flux below the $1σ$ interval of the SK indication. Keeping the core-collapse rate at its nominal value and varying all other inputs together, the highest flux model reaches some three times the SK best-fit indication. Future measurements of the DSNB flux and spectral hardness would help distinguish higher core-collapse rate normalizations from a larger high energy contribution from black hole forming collapses, opening a path toward DSNB astrophysics.",
+      "arxiv_id": "2612.36234v1",
+      "title": "Measuring dense nuclear matter parameters with supernova gravitational waves",
+      "abstract": "The equation of state of hot, dense nuclear matter remains poorly constrained. We present the first Bayesian inference of individual nuclear matter parameters from the core-bounce gravitational-wave signals of rapidly rotating core-collapse supernovae, using 2135 simulations with 97 parametrized equations of state and real LIGO--Virgo noise. For a Galactic event, the nucleon effective mass and the symmetry energy are constrained out to $\\sim$10 kpc, while the slope and curvature of the symmetry energy require nearby events. These results establish Galactic CCSNe as a probe of dense matter.",
       "authors": [
-        "Andrew Caruso",
-        "Shunsaku Horiuchi",
-        "Tomoya Kinugawa",
-        "Volodymyr Takhistov"
+        "Y. S. Abylkairov",
+        "A. Akhmetali",
+        "P. Cerdá-Durán",
+        "J. A. Font",
+        "A. Torres-Forné",
+        "A. S. Schneider",
+        "E. O'Connor",
+        "M. Zanolin",
+        "E. Abdikamalov"
       ],
-      "url": "https://arxiv.org/abs/2612.32422v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.36234v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-22",
       "score": 8,
       "tier": 1,
-      "instrument": "MK67 (future spec.)"
+      "instrument": "RC400"
     },
     {
       "arxiv_id": "2612.35062v1",
@@ -190,6 +246,24 @@
       "instrument": "MK67 (future spec.)"
     },
     {
+      "arxiv_id": "2612.35597v1",
+      "title": "The orbit of the recurrent nova T Coronae Borealis as seen by Gaia and analysed with Claude",
+      "abstract": "T Coronae Borealis, a symbiotic recurrent nova expected to erupt soon, contains a massive white dwarf (WD) accreting from a red giant (RG) in a $P_{\\rm orb} \\simeq 227.6$ d orbit. Its component masses, and hence whether the WD is growing towards the Chandrasekhar limit, hinge on a poorly known inclination. We use Gaia Data Release 4 (DR4) to measure the orbit directly. The DR4 epoch radial velocities give $K_{\\rm RG} = 24.21 \\pm 0.09$ km/s, consistent with ground-based values. The epoch astrometry clearly reveals the photocentre orbit. Measuring it accurately requires modelling two systematic effects that the pipeline leaves uncorrected: a chromatic error, predicted from the epoch BP/RP spectra, and a slow drift between Gaia's two fields of view. The joint fit yields $i = 66.0 \\pm 1.7^\\circ$, a photocentre semi-major axis $α= 0.468 \\pm 0.018$ mas and a zero-point-corrected parallax $\\varpi = 1.100 \\pm 0.016$ mas ($d = 909 \\pm 13$ pc). This is $2.9σ$ below the DR4 catalogue value, which is biased by its single-star solution. The epoch BP/RP and RVS spectra show that the hot component contributed $21 \\pm 2$ per cent of $G$-band light, for $E(B-V) = 0.10 \\pm 0.02$ from the 2175 Å feature in HST spectra. At our inclination, a WD near the Chandrasekhar mass requires a giant of $M_{\\rm RG} \\simeq 1.05 M_\\odot$, whereas the latest dynamical giant mass implies $M_{\\rm WD} \\simeq 1.13 M_\\odot$. The photocentre orbit's size, and its response to the changing hot-light fraction, place the hot light near the centre of mass rather than on the WD. We briefly discuss the implications of human-directed, AI-driven research, of which this paper is an example. We release the data, code and a prompt-level transcript of the work.",
+      "authors": [
+        "Christian Knigge",
+        "Poshak Gandhi",
+        "Yue Zhao",
+        "Pornisara Nuchvanichakul",
+        "Simone Scaringi"
+      ],
+      "url": "https://arxiv.org/abs/2612.35597v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-21",
+      "score": 6,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
       "arxiv_id": "2612.33098v1",
       "title": "Periodic Photometric Variation of Gaia BH4: Ellipsoidal and Doppler Beaming Modulations",
       "abstract": "We report detection of ellipsoidal and relativistic Doppler beaming modulations in TESS photometry of the black-hole short-period binary Gaia BH4, complementing the variability reported in the Gaia DR4 discovery paper. A model of the two modulations together fitted simultaneously to all eight TESS sectors yields semi-amplitudes of $5.59\\pm0.20$ ppt and $3.29\\pm0.53$ ppt for the ellipsoidal and beaming modulations, respectively, consistent with the known Gaia orbit. Using the period and phase from TESS alone, we infer a mass function of $5.5^{+3.1}_{-2.2}\\,M_\\odot$ from the beaming component. The TESS residuals reveal additional variability with a period of approximately 2 d, slightly longer than the binary period, possibly associated with stellar rotation. A central self-lensing event in the Gaia BH4 system would produce a brightening of approximately 2 ppt for the adopted stellar parameters, if the orbital inclination is close to $90^{\\circ}$.",
@@ -209,6 +283,21 @@
       "category": "astro-ph.SR",
       "published": "2026-12-20",
       "score": 6,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.35683v1",
+      "title": "Physical Properties of Type Ibn Supernovae and of Their Progenitor Circumstellar Material from Bolometric Light Curve Modeling",
+      "abstract": "Type Ibn supernovae (SNe) are a rare class of interacting H-poor SNe, whose progenitor systems have yet to be definitively identified. We construct the bolometric light curves of a sample of well documented Ibn SNe and infer their physical parameters using $^{56}$Ni radioactive-decay and circumstellar material (CSM) interaction models, considering both constant-shell and wind-type CSM profiles. We find that the bolometric light curves show homogeneity in their early-time decline rate ($10^{41}$--$10^{42}$\\,erg\\,s$^{-1}$\\,day$^{-1}$) and peak bolometric luminosity ($10^{42}$--$10^{43}$\\,erg\\,s$^{-1}$), and that the emission cools on similar time scales as that of Type II SNe. Our model fits show that radioactive decay alone cannot explain the light curves of Ibn SNe, and that CSM interaction is a dominant source of emission. We find typical ejecta masses of $\\lesssim1M_{\\odot}$, typical $^{56}$Ni masses of $\\lesssim0.1M_{\\odot}$ and typical CSM masses of $\\lesssim0.5M_{\\odot}$. Compared to Type Ib/c supernovae, Ibn events show narrower distributions in ejecta and $^{56}$Ni mass, but a broader spread in the ratio of these quantities. While individual events clearly prefer either shell or wind CSM profiles, we find no clear global preference for a single CSM density profile across the sample. We derive $γ$-deposition histories for events with late-time observations, placing Ibn SNe between stripped-envelope and H-rich SNe. Pre-peak observations are critical for constraining CSM parameters, while late time measurements and precise explosion time estimates are necessary for constraining the radioactive decay parameters. Such observations for more events will help better characterize Type Ibn SNe, their physics, and their progenitor systems.",
+      "authors": [
+        "Tom Ben-Ami",
+        "Iair Arcavi"
+      ],
+      "url": "https://arxiv.org/abs/2612.35683v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-21",
+      "score": 5,
       "tier": 2,
       "instrument": "RC400"
     },
@@ -247,37 +336,51 @@
       "instrument": "MK67 (future spec.)"
     },
     {
-      "arxiv_id": "2612.32351v1",
-      "title": "Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae",
-      "abstract": "Multidimensional core-collapse simulations that follow the explosion for several seconds increasingly find black hole supernovae (BHSNe), in which the proto-neutron star (PNS) collapses to a black hole (BH) while the explosion is still developing. We present the gravitational wave, neutrino and light-curve signatures of 18 BHSNe simulated in two-dimensional axisymmetry. The progenitors span 20-60 $M_\\odot$, form a BH 0.75-4.7 s after bounce, and explode with energies of $2\\times10^{49}$-$3\\times10^{51}$ erg. With tracer-particle nucleosynthesis and the SNEC code, we compute the first light curves for a suite of BHSNe. The models up to 45 $M_\\odot$ resemble Type IIP supernovae, eject up to 0.15 $M_\\odot$ of $^{56}$Ni, and show no clear sign of the BH, although some eject so little oxygen that nebular spectra would underestimate their progenitor mass. The least energetic models give faint, nearly year-long plateaus with no radioactive tail. We follow the PNS oscillations up to 10 kHz in the gravitational waves, PNS radius and central density. Besides the dominant ridge, identified by perturbation analysis as the $g_1$ mode below the power gap and the f-mode above it and reaching 2.3-4.1 kHz at BH formation, these reveal p-mode overtones and further modes, not all quadrupolar, reaching from the surface into the core. These include the fundamental radial mode, whose frequency falls towards zero as the PNS approaches its maximum mass. It imprints on the neutrinos, modulating the IceCube count rate by up to 2%, with an expected single-trial significance of $4.5σ$ for a source at 3.5 kpc without flavor conversion.",
+      "arxiv_id": "2612.35878v1",
+      "title": "ASTRAS:Advanced Stacking Techniques Revisiting Astronomical Spectroscopy",
+      "abstract": "Many cosmological spectroscopic surveys prioritize obtaining large sets of redshift measurements over obtaining the high-quality spectra needed to reconstruct galaxy properties, such as stellar age and star formation history. To derive these properties, astronomers resort to spectra stacking, median averaging many individual spectra, and often grouping galaxies based just on their stellar mass. This inevitably leads to the mixing of galaxies with different properties within the resulting groups, reducing the usefulness of the stacked spectra analysis. To remove this limitation, we propose a new partitioning plus stacking technique: ASTRAS, an ensemble of ML methods capable of optimizing the traditional procedure, leading to the creation of homogeneous partitioning groups, and of a set of stacked spectra that accurately sample the distribution of galaxy properties being analysed. The core of ASTRAS consists of a set of partitioning algorithms, used to divide the input sample into homogeneous groups, to obtain one stacked spectrum for each group. Among the best performing algorithms we list KMeans and the recently proposed BKM+, capable of producing equally populated groups. ASTRAS includes a fast spectra stacking stage, and an SED fitting stage, used to evaluate the quality of the stacked spectra. We tested ASTRAS on a simulated dataset of 10 000 early-type galaxies, for full control over the comparison between input data and output results. We confirm the capability of ASTRAS in producing stacked spectra that reproduce the different SFHs used to create our simulated input dataset, with a data handling pipeline capable of producing results in quasi real-time on a laptop computer. We therefore consider ASTRAS to be a significant improvement in the field of... (abridged)",
       "authors": [
-        "Oliver Eggenberger Andersen",
-        "Evan O'Connor",
-        "Shuai Zha",
-        "Haakon Andresen"
+        "M. Rossati",
+        "M. Scodeggio",
+        "A. Gargiulo",
+        "P. Franzetti",
+        "M. Fumana"
       ],
-      "url": "https://arxiv.org/abs/2612.32351v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.35878v1",
+      "category": "astro-ph.IM",
+      "published": "2026-12-21",
       "score": 5,
       "tier": 2,
       "instrument": "MK67 (future spec.)"
     },
     {
-      "arxiv_id": "2612.31965v1",
-      "title": "Probing magnetar central engines in short GRBs through fallback accretion and extended X-ray emission",
-      "abstract": "Short gamma-ray bursts (sGRBs) are associated with compact binary mergers, as confirmed by the joint detection of GW 170817 and GRB 170817A. However, the nature of the post-merger remnant remains uncertain, with possible outcomes ranging from prompt black-hole formation to a long-lived millisecond magnetar. Magnetar central engines can be constrained indirectly via extended X-ray emission or late-time kilonova afterglow observations in radio. In this study, a sample of 9 sGRBs between 2016 to 2025 were selected based on their extended X-ray emission in the Swift/BAT and Swift/XRT light curves, confirmed redshift and luminosity cut-off of $10^{52$ erg/s. We adopt a fallback accretion into a magnetar propeller model to investigate morphological changes in light curves and fit the extended emission of these events. Three energy bands were evaluated for joint BAT-XRT fitting: the XRT band (0.3-10 keV), the BAT band (15-50 keV), and native energy bands. The parameters derived from these fits are consistent with predictions for magnetar properties and fallback accretion models with an exception of GRB~231117A. Fits varied by burst, with five satisfying the XRT band, one BAT band, and the remainder three bursts are best fitted with the native bands. The inferred initial disc masses from the modelling constrain the mass ratio and total mass for the binary neutron star progenitors through a parameter space, with more massive discs favouring lower total binary masses at a given mass ratio. Finally, we highlight that future late-time radio follow-ups of kilonova afterglows from these events with MeerKAT and the upcoming SKA, will be crucial for obtaining direct evidence of magnetar central engines in compact binary mergers.",
+      "arxiv_id": "2612.37317v1",
+      "title": "Procedural Small-Body Generation and Camera-Driven Image Modeling",
+      "abstract": "Small-body missions rely on their cameras for both science and navigation. Images may be used to reconstruct the shape of the target, count its boulders, map its albedo, and estimate the position of the spacecraft. Before arrival, however, most characteristics of the target are unknown. Ground-based observations may constrain its spin state, a coarse shape, and its spectral type, but cannot resolve its surface. The unknown characteristics cannot be transferred from visited bodies either, since these differ widely in shape, composition, and surface. Image-processing algorithms must therefore be designed and tested before the surface is known. This work proposes a methodology to generate synthetic images for validating these algorithms. Unlike real images, they come with an exact ground truth, so the errors that would remain unknown in flight can be measured. The methodology starts from the coarse shape model of the target and adds the surface detail it lacks. This detail is consistent with observations of the target and its analogs. The surface is refined down to the finest scale resolved at closest approach, so that the scene contains all the detail the camera can record while remaining light enough to build and render. Images are then rendered with physically based models of the surface reflectance and the camera. The procedural surface can be rebuilt many times, spanning the uncertain parameters. The methodology is applied to the binary asteroid (65803) Didymos and Dimorphos and to (99942) Apophis, as observed by the Hera Milani and RAMSES Farinella CubeSats, respectively.",
       "authors": [
-        "Ankur Ghosh",
-        "Pal Vivek Akhileshwar",
-        "Jagdish C. Joshi",
-        "Lutendo Nyadzani",
-        "Soebur Razzaque"
+        "Umberto Mondini",
+        "Paolo Panicucci",
+        "Oscar Fuentes-Muñoz",
+        "Francesco Topputo"
       ],
-      "url": "https://arxiv.org/abs/2612.31965v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-19",
-      "score": 5,
+      "url": "https://arxiv.org/abs/2612.37317v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-22",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.36910v1",
+      "title": "A 3.96-Day Transiting Planet Candidate Around the Apparently Young M4 Dwarf TIC 375035131",
+      "abstract": "We report a transiting planet candidate around TIC 375035131, an active, rapidly rotating M4 dwarf at 92 pc. The star is 1.2 mag brighter than dwarfs of its colour. Weak sodium absorption suggests youth, undetected lithium mildly favours an age above ~20 Myr, and its motion is consistent with the 30-45 Myr Carina complex. In TESS full-frame images of 1673 small stars we find a 0.1% dip every 3.962 d. Two-minute data covering 227 transits give a box depth of 1091 +/- 125 ppm (empirical error), and two other reductions of the same observations agree. In retrospective tests at the original ephemeris, the dip recurs in nine later sectors not used in the search, 2.9-4.2 control standard deviations above the control mean, depending on filter and code (1.4-5.0 with refitted timings). A second analysis with new code finds a consistent depth and shape and no sign that a stable spot pattern causes the dip. Centroids and difference images place the source near the target. With the TESS pixel model and equal depths in both bands, resolved Gaia DR4 photometry of two predicted transits disfavours two of the three main neighbours. For a single host, circular orbit and non-grazing transit, the radius is 1.79 (+0.23/-0.21) Earth radii with our adopted stellar radius and about 1.6 Earth radii scaled to 30-45 Myr model radii. A strongly diluted, unresolved eclipsing binary at twice the period fits almost as well and remains a viable alternative. Imaging and multi-band transits can test it. A weaker 1.261-d dip recurs but depends on the reduction.",
+      "authors": [
+        "Branislav Mateáš"
+      ],
+      "url": "https://arxiv.org/abs/2612.36910v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-22",
+      "score": 4,
       "tier": 2,
       "instrument": "RC400"
     },
@@ -294,6 +397,25 @@
       "score": 4,
       "tier": 2,
       "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.36240v1",
+      "title": "Far from home: Understanding the large offsets of short gamma-ray bursts with POSYDON",
+      "abstract": "The wide range of galactocentric offsets observed for short gamma-ray bursts (SGRBs) raises questions about how their double neutron star (DNS) progenitors evolve and migrate before merger. We investigate this using 25 DNS populations generated with POSYDON, following their trajectories through the gravitational potentials of 70 observed SGRB hosts while accounting for host-specific star-formation histories and host-association selection. Both moderate- and strong-kick prescriptions are statistically consistent with the observed offsets. Strong kicks provide the closest match to the full sample, while moderate kicks better reproduce offsets in the most confidently associated hosts. Across our galaxy models, $\\simeq20$--$30\\%$ of merging DNSs produced under the strong-kick prescription become gravitationally unbound from their hosts, compared with less than $2\\%$ under moderate kicks. Roughly $20\\%$ of strong-kick mergers would also fail the criterion for association with their true host, compared with only a few percent under moderate kicks. Nevertheless, $\\simeq 10$--$30\\%$ of DNS mergers have delay times shorter than 100 Myr across kick prescriptions, limiting the distances even strongly kicked binaries can travel. The predicted offsets also depend appreciably on host-galaxy assumptions: more extended progenitor birth distributions increase the median offsets under moderate kicks by approximately $50\\%$ in late-type galaxies, while accounting for galaxy evolution reduces median offsets in early-type hosts by factors of $\\simeq2$--$3$. Our results show that the observed SGRB offsets cannot be interpreted in terms of natal kicks alone, but depend on the evolutionary pathways of their progenitors and the galactic environments in which they form and merge.",
+      "authors": [
+        "Ish Gupta",
+        "Abhishek Chattaraj",
+        "Debatri Chattopadhyay",
+        "Michael Zevin",
+        "Wen-fai Fong",
+        "Vicky Kalogera"
+      ],
+      "url": "https://arxiv.org/abs/2612.36240v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-22",
+      "score": 4,
+      "tier": 2,
+      "instrument": "RC400"
     },
     {
       "arxiv_id": "2612.34184v1",
@@ -329,36 +451,31 @@
       "instrument": "MK67 (future spec.)"
     },
     {
-      "arxiv_id": "2612.32503v1",
-      "title": "Spin Me Right Round: Accretion Spin-up and Spin-down in Wide-Binary Dwarf Carbon Stars",
-      "abstract": "Dwarf carbon (dC) stars are main-sequence stars that accreted carbon-rich material and angular momentum from a former asymptotic giant branch (AGB) companion, now a white dwarf (WD). All X-ray-detected dCs with known rotation periods are in short-period binaries, where tidal locking rather than accretion may set their spin. We present Chandra and Hubble observations of three dCs in wide astrometric binaries ($P_{\\rm orb}=2.2-11.4$ yr), where rapid rotation must come from accretion. Only LP 225-12 is detected ($\\log(L_X/L_{\\rm bol})=-4.01^{+0.19}_{-0.23}$); its 15.3 day rotation period and X-ray luminosity are consistent with the unsaturated rotation-activity relation of M dwarfs. Its ultraviolet-detected WD companion has $T_{\\rm eff}\\approx8200$ K, a cooling age of 0.8 Gyr, and a mass of 0.48-0.50 $M_\\odot$, at or just below the $\\approx0.53$ $M_\\odot$ minimum for a carbon AGB remnant. Stellar models that become carbon-rich without Roche-lobe overflow require a metal-poor ([Fe/H] $\\lesssim-1.5$), $\\approx$0.85-1.1 $M_\\odot$ progenitor whose AGB evolution was cut short by mass transfer, and a system age of 5-11 Gyr. LP 225-12 rotates like a $\\sim$1 Gyr-old M dwarf, as expected if accretion reset its rotation 0.8 Gyr ago, and standard magnetic-braking models reproduce its period. HE 2115-0709 and LP 758-43, whose mass transfer ended $\\gtrsim2$ Gyr ago, are undetected ($\\log(L_X/L_{\\rm bol})<-3.8$ and $<-3.7$), excluding saturated emission; LP 758-43 has a candidate 45.7 day period, as expected from magnetic braking. Wide-orbit dCs thus appear to be spun up by accretion and then brake normally, and should fade below $\\log(L_X/L_{\\rm bol})\\approx-4$ within $\\sim$1-2 Gyr.",
+      "arxiv_id": "2612.36949v1",
+      "title": "Measurements of Ultra-high-energy Cosmic-ray Mass Composition Burdened by Systematic Uncertainties Coming from Air-shower Modelling",
+      "abstract": "The interpretation of ultra-high-energy cosmic-ray measurements in terms of primary mass composition is limited by uncertainties in the modelling of hadronic interactions in extensive air showers coming from extrapolations well beyond the kinematic and energy regimes accessible at the Large Hadron Collider. These extrapolations introduce substantial systematic uncertainties in the predicted depth of shower maximum (Xmax) and the muonic signal at the ground. Recent analyses of the Pierre Auger Observatory data indicate that modifications of the predicted depth of shower maximum and of the hadronic ground signal improve the simultaneous description of both observables. The latest hadronic interaction models reduce some discrepancies but do not eliminate the deficit in the simulated hadronic signal. The model extrapolations of the proton--proton inelastic cross-section remain compatible with measured data, while the true Xmax scale remains the main source of systematic uncertainty of the primary mass composition. The small fluctuations of the measured Xmax using Deep Neural Network above 40 EeV can constrain the predicted absolute scale of Xmax. Assuming pure nitrogen and iron nuclei as limiting mass compositions at the highest energies, the preliminary quasi model-independent constraints on the evolution of the primary fractions and implications for the muon deficit are discussed.",
       "authors": [
-        "Benjamin R. Roulston",
-        "Alexander Rosmarino",
-        "Lucas Borges Ferreira da Rocha",
-        "Arnaud Soulard",
-        "Paul J. Green",
-        "Rodolfo Montez",
-        "Jeremy J. Drake"
+        "Jakub Vícha"
       ],
-      "url": "https://arxiv.org/abs/2612.32503v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.36949v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-22",
       "score": 4,
       "tier": 2,
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.32480v1",
-      "title": "Metamorphic Novae II. V1405 Cas - Mass Ejection Mechanism",
-      "abstract": "We identified the slow nova V1405 Cas to be a member of the metamorphic nova class, in addition to HR Del, V723 Cas, V5558 Sgr, and Gaia22alz. In our metamorphic nova theory, a nova outburst begins from a static evolution, but through a violent relaxation phase, it eventually metamorphoses into a wind evolution. We found the observational evidence of mass loss mechanism in the literature, i.e., constant color $B-V$ that suggests free-free emission spectrum, anti-correlation between the optical brightness and wind velocity, detection of gamma-rays and hard X-rays only after the prominent optical peak, and correlation with the angular size of the source and optical brightness. All of these are consistent with the emergence of optically thick winds from the nova photosphere. We conclude that the driving force of the mass loss is continuum-radiation-pressure-gradient in the deep inside of the photosphere. A shock naturally arises far outside the nova photosphere. A shock itself is not a main contributor to the nova luminosity but a resultant phenomenon. We discuss another working hypothesis of multiple outflows and delayed mass ejection, to which we find less supports by the observational data.",
+      "arxiv_id": "2612.36367v1",
+      "title": "MUCUR GRMHD: Testing the Meridional-Plane Code, and Relativistic Jets from Equatorially Fed Kerr Black Holes",
+      "abstract": "We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic magnetohydrodynamics (GRMHD) codes. The code evolves the Valencia equations in horizon-penetrating Kerr--Schild coordinates with HLLE fluxes and constrained transport. Tests in the meridional plane reproduce the Blandford--Znajek (BZ) power of split monopoles for a=0.5--0.99 to within 2%--6%, second-order convergence of Michel accretion through the horizon, mass and energy conservation in Bondi inflow onto a Kerr hole, the absence of the Meissner effect in conducting Wald magnetospheres, and the spin dependence of published magnetized-torus models. We then study a Kerr black hole fed by magnetized gas through an equatorial window, with both poles open, in twelve runs that vary the spin, field strength, feeding geometry and angular momentum of the supply. The inflow drags the vertical field onto the hole, and every spinning hole launches jets with 0.64--0.92 of the BZ power of the instantaneous horizon flux and efficiencies of 0.54, 1.33 and 2.05 for $a=0.5$, 0.9 and 0.99; a non-rotating hole collects the same flux but launches no jet. Without three-dimensional interchange modes, the flux grows beyond the saturation value of magnetically arrested disks until a magnetic eruption expels the gas, at a critical horizon flux that falls with spin and is independent, to within 12%, of the supply field strength. A wider supply raises the efficiency, and a supply whose angular momentum approaches that of the innermost stable orbit collects in a ring, supported partly by its rotation and mainly by gas pressure, and accretes in bursts.",
       "authors": [
-        "Mariko Kato",
-        "Izumi Hachisu"
+        "Orhan Donmez",
+        "Ghulam Mustafa",
+        "Chengxun Yuan"
       ],
-      "url": "https://arxiv.org/abs/2612.32480v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.36367v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-22",
       "score": 4,
       "tier": 2,
       "instrument": "RC400"
