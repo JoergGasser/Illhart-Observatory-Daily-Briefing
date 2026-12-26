@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-25T13:22:45Z",
-  "date": "2026-12-25",
-  "total_fetched": 153,
-  "relevant_count": 36,
+  "generated_utc": "2026-12-26T12:41:29Z",
+  "date": "2026-12-26",
+  "total_fetched": 84,
+  "relevant_count": 24,
   "min_score": 3,
   "articles": [
     {
@@ -33,23 +33,6 @@
       "url": "https://arxiv.org/abs/2612.39520v1",
       "category": "astro-ph.SR",
       "published": "2026-12-23",
-      "score": 12,
-      "tier": 1,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.37996v1",
-      "title": "Quark Matter Phase Boundary Propagation in Neutron Star Mergers",
-      "abstract": "We study the propagation of a phase boundary between metastable nuclear matter and quark matter under the conditions found in neutron stars, neutron star mergers, and supernovae. Existing studies of the observable signatures of a first-order deconfinement transition in post-merger dynamics generally assume this conversion is instantaneous, while studies focusing on interface modes during inspiral assume the composition is frozen. Since the transition requires a change in flavor composition, the actual rate is set by weak interactions and diffusion. To clarify the conversion timescale, and delineate its dependence on density and temperature, we analyze the pressure-driven propagation of a nuclear/quark phase boundary. We apply the steady-state hydrodynamic equations in the isothermal and adiabatic limits and solve the equations numerically. We also derive analytic expressions that approximate the numerical results well. We find that in typical merger and supernova conditions, the phase boundary moves at a maximum speed of roughly $10^2$-$10^3$ m/s, which disfavors the instantaneous treatment: the conversion is slow compared with characteristic hydrodynamic timescales, but may proceed over the lifetime of a long-lived remnant. We also find that in the inspiral phase of a neutron star merger, depending on the amplitude of the density oscillation, a frozen approximation might be suitable for the calculation of interface modes. Our results motivate the explicit inclusion of finite phase conversion rates in simulations that feature a first-order transition to quark matter.",
-      "authors": [
-        "Mark G. Alford",
-        "Liam Brodie",
-        "Alexander Haber",
-        "Jiazhen Shao"
-      ],
-      "url": "https://arxiv.org/abs/2612.37996v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-22",
       "score": 12,
       "tier": 1,
       "instrument": "RC400"
@@ -146,23 +129,6 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.38016v1",
-      "title": "Assessing a Possible Surviving Companion in the Type Ia SNR DEM L71",
-      "abstract": "To reveal the nature of Type Ia supernovae, one approach is to identify surviving companions of the progenitor systems near the explosion centers of their remnants. In DEM L71, Star 80 was previously reported as a potential surviving companion because of its peculiar radial velocity, offset by more than $2.5σ$ from the mean of the underlying stellar population. However, this star lies at a relatively large distance ($13.2''$) from the previously estimated SN explosion site, whose positional uncertainty was not well quantified. If it were the surviving companion, it would require an unusually large proper motion. In this study, we apply a robust mixture-model framework to reassess the explosion site and determine a positional uncertainty of $8.85''$ at the 68.3% confidence level. Consequently, we define a primary search radius of $13.95''$. Star 80 lies only $0.52''$ beyond this radius, greatly reducing the required proper motion. Furthermore, the photometric properties of Star 80 lie close to post-He-flash red giant surviving-companion models in the color-magnitude diagrams. Its stellar properties are broadly consistent with a post-He-flash red giant, and its Gaia DR4 LMC membership probability of 99.92% supports its possible association with DEM L71. These results suggest that Star 80 is a plausible surviving-companion candidate for the SN progenitor in DEM L71. Finally, we estimate the circumstellar medium mass within the remnant to be $\\sim 0.10$--$0.49\\,M_\\odot$. The presence of circumstellar medium is compatible with either a single-degenerate or core-degenerate scenario, while its aspherical structure is consistent with the latter.",
-      "authors": [
-        "Wing-Ying Eaudrie Wan",
-        "Chuan-Jui Li",
-        "Yu-Kai Lin",
-        "Kuo-Chuan Pan"
-      ],
-      "url": "https://arxiv.org/abs/2612.38016v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-22",
-      "score": 8,
-      "tier": 1,
-      "instrument": "MK67 (future spec.)"
-    },
-    {
       "arxiv_id": "2612.40348v1",
       "title": "Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing",
       "abstract": "Strong pulsar kicks during supernova explosions in binary systems are thought to produce a fraction of retrograde-spinning neutron stars (NSs) in high-mass X-ray binaries (HMXBs) with wider orbital separations. However, it is usually difficult to measure the spin direction of an NS, prograde or retrograde, relative to the orbital motion. Here, we report clear evidence for a \"prograde\" spinning NS in the HMXB 4U1538-522. We performed spin- and orbital-phase-resolved spectral analyses using archival NuSTAR, NICER, and Suzaku data, deriving a spin-folded profile for the pulsating Fe K$α$ fluorescence emission line with a period of approximately 526.5 s. We then calculated the time lag of the Fe K$α$ line relative to the pulsed X-ray continuum using cross-correlation analysis as a function of the 3.7-day orbital phase. Assuming that the Fe K$α$ emission originates from material preferentially distributed toward the companion star, irradiated by the X-ray pulsar, the phase lag can be modeled analytically based on two factors: the light-crossing time within the binary system ($\\lesssim$57 sec) and the rotating NS lighthouse lag ($\\sim$0-520 sec). This comparison allows us to discriminate between prograde and retrograde scenarios, leading to the conclusion that the observed time delay is consistent with a prograde-spinning NS. This Fe K$α$ line methodology could provide a simple and effective new methodology for measuring the spin-orbital alignment of NSs in binary systems.",
@@ -195,117 +161,6 @@
       "url": "https://arxiv.org/abs/2612.38160v1",
       "category": "astro-ph.HE",
       "published": "2026-12-23",
-      "score": 8,
-      "tier": 1,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.37881v1",
-      "title": "Evidence for a TeV Halo around B0611+22 from HAWC Observations of the IC 443 Region",
-      "abstract": "Previous HAWC observations of the IC 443 region showed that a new extended component is also present in the region, independent from the emission of the supernova remnant. This extended source has a relatively hard spectrum with an index of $-2.55^{+0.05}_{-0.06}$ assuming a simple power law. In this new study, we found evidence that makes this source a strong candidate to be a TeV halo, with the pulsar B0611+22 as the likely source of the injected electrons. Using a simple halo model, where the electron spectrum is assumed to be a power law with exponential cutoff at 100 TeV, we find a spectral index of $0.6\\pm0.4$, with a fraction of $0.17\\pm0.05$ of the spin-down luminosity going to accelerate electrons. The measured diffusion coefficient around the halo is strongly suppressed, with a value of $\\log_{10} (D/{\\rm cm^{2}\\,s^{-1}}) \\sim 28$ at an electron energy of 100 TeV, about two orders of magnitude below the average interstellar medium value of $\\log_{10} (D/{\\rm cm^{2}\\,s^{-1}}) \\sim 30$. This gives a diffusion radius of 56~pc (1$^{\\circ}$ size at 3.5 kpc) at an electron energy of 100~TeV. This new halo candidate helps us increase our understanding of this source population in our Galaxy.",
-      "authors": [
-        "A. Andrés",
-        "E. Anita-Rangel",
-        "M. Araya",
-        "J. C. Arteaga-Velázquez",
-        "H. A. Ayala Solares",
-        "R. Babu",
-        "P. Bangale",
-        "A. Bernal",
-        "K. S. Caballero-Mora",
-        "T. Capistrán",
-        "A. Carramiñana",
-        "U. Cotti",
-        "J. Cotzomi",
-        "E. De la Fuente",
-        "P. Desiati",
-        "N. Di Lalla",
-        "R. Diaz Hernandez",
-        "M. A. DuVernois",
-        "T. Ergin",
-        "C. Espinoza",
-        "N. Fraija",
-        "J. A. García-González",
-        "F. Garfias",
-        "N. Ghosh",
-        "S. Giri",
-        "M. M. González",
-        "J. A. González",
-        "J. Gyeong",
-        "I. Herzog",
-        "D. Huang",
-        "A. Iriarte",
-        "S. Kaufmann",
-        "R. Kirk",
-        "J. S. Lee",
-        "H. León Vargas",
-        "J. T. Linnemann",
-        "A. L. Longinotti",
-        "G. Luis-Raya",
-        "K. Malone",
-        "O. Martinez",
-        "J. Martínez-Castro",
-        "J. A. Matthews",
-        "P. Miranda-Romagnoli",
-        "E. Moreno",
-        "M. Mostafá",
-        "M. Najafi",
-        "L. Nellen",
-        "Y. Niroula",
-        "N. Omodei",
-        "M. Osorio-Archila",
-        "E. G. Pérez-Pérez",
-        "E. Ponce",
-        "S. Recchia",
-        "C. D. Rho",
-        "A. Rodriguez Parra",
-        "D. Rosa-González",
-        "M. Roth",
-        "A. Sandoval",
-        "J. Serna-Franco",
-        "S. Shankar",
-        "M. Shin",
-        "Y. Son",
-        "R. W. Springer",
-        "O. Tibolla",
-        "K. Tollefson",
-        "I. Torres",
-        "X. Wang",
-        "Z. Wang",
-        "I. J. Watson",
-        "H. Wu",
-        "S. Yu",
-        "S. Yun-Cárcamo",
-        "X. Zhang",
-        "H. Zhou",
-        "C. de León",
-        "the HAWC Collaboration"
-      ],
-      "url": "https://arxiv.org/abs/2612.37881v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-22",
-      "score": 8,
-      "tier": 1,
-      "instrument": "MK67 (future spec.)"
-    },
-    {
-      "arxiv_id": "2612.36234v1",
-      "title": "Measuring dense nuclear matter parameters with supernova gravitational waves",
-      "abstract": "The equation of state of hot, dense nuclear matter remains poorly constrained. We present the first Bayesian inference of individual nuclear matter parameters from the core-bounce gravitational-wave signals of rapidly rotating core-collapse supernovae, using 2135 simulations with 97 parametrized equations of state and real LIGO--Virgo noise. For a Galactic event, the nucleon effective mass and the symmetry energy are constrained out to $\\sim$10 kpc, while the slope and curvature of the symmetry energy require nearby events. These results establish Galactic CCSNe as a probe of dense matter.",
-      "authors": [
-        "Y. S. Abylkairov",
-        "A. Akhmetali",
-        "P. Cerdá-Durán",
-        "J. A. Font",
-        "A. Torres-Forné",
-        "A. S. Schneider",
-        "E. O'Connor",
-        "M. Zanolin",
-        "E. Abdikamalov"
-      ],
-      "url": "https://arxiv.org/abs/2612.36234v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-22",
       "score": 8,
       "tier": 1,
       "instrument": "RC400"
@@ -665,54 +520,6 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.37317v1",
-      "title": "Procedural Small-Body Generation and Camera-Driven Image Modeling",
-      "abstract": "Small-body missions rely on their cameras for both science and navigation. Images may be used to reconstruct the shape of the target, count its boulders, map its albedo, and estimate the position of the spacecraft. Before arrival, however, most characteristics of the target are unknown. Ground-based observations may constrain its spin state, a coarse shape, and its spectral type, but cannot resolve its surface. The unknown characteristics cannot be transferred from visited bodies either, since these differ widely in shape, composition, and surface. Image-processing algorithms must therefore be designed and tested before the surface is known. This work proposes a methodology to generate synthetic images for validating these algorithms. Unlike real images, they come with an exact ground truth, so the errors that would remain unknown in flight can be measured. The methodology starts from the coarse shape model of the target and adds the surface detail it lacks. This detail is consistent with observations of the target and its analogs. The surface is refined down to the finest scale resolved at closest approach, so that the scene contains all the detail the camera can record while remaining light enough to build and render. Images are then rendered with physically based models of the surface reflectance and the camera. The procedural surface can be rebuilt many times, spanning the uncertain parameters. The methodology is applied to the binary asteroid (65803) Didymos and Dimorphos and to (99942) Apophis, as observed by the Hera Milani and RAMSES Farinella CubeSats, respectively.",
-      "authors": [
-        "Umberto Mondini",
-        "Paolo Panicucci",
-        "Oscar Fuentes-Muñoz",
-        "Francesco Topputo"
-      ],
-      "url": "https://arxiv.org/abs/2612.37317v1",
-      "category": "astro-ph.EP",
-      "published": "2026-12-22",
-      "score": 4,
-      "tier": 2,
-      "instrument": "MK67 (future spec.)"
-    },
-    {
-      "arxiv_id": "2612.40894v1",
-      "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
-      "abstract": "A table of planetary trajectories hides much of the work of discovery: deciding what to follow and how to measure its motion. Digital Tycho asks AI agents to observe modified solar systems from a rotating planet. Agents choose the context of each exposure (time, site, pointing and magnification) and infer axial tilt, relative masses and the law of attraction. A human-guided agent improved from 79 to 97 out of 100 over five submissions on ten fixed systems. Two lessons emerged. An image may simply confirm that a target is centred. The parallax then comes from combining simultaneous pointings at two sites. The precision needed to reject a rival law depends on how far the predictions diverge in the chosen context. In a separate randomized evaluation, mean scores for 19 agent configurations ranged from 17.84 to 87.45. Only three earned any credit for identifying the functional form of the force. Agents still struggle to find where familiar physics fails. The benchmark itself rewards fitting familiar models; future tests should challenge agents to identify the variables and interactions of unfamiliar worlds.",
-      "authors": [
-        "Yusheng Chen",
-        "Ziyu Xu",
-        "Yi-Xin Liu",
-        "Jianfeng Li"
-      ],
-      "url": "https://arxiv.org/abs/2612.40894v1",
-      "category": "astro-ph.EP",
-      "published": "2026-12-22",
-      "score": 4,
-      "tier": 2,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.36910v1",
-      "title": "A 3.96-Day Transiting Planet Candidate Around the Apparently Young M4 Dwarf TIC 375035131",
-      "abstract": "We report a transiting planet candidate around TIC 375035131, an active, rapidly rotating M4 dwarf at 92 pc. The star is 1.2 mag brighter than dwarfs of its colour. Weak sodium absorption suggests youth, undetected lithium mildly favours an age above ~20 Myr, and its motion is consistent with the 30-45 Myr Carina complex. In TESS full-frame images of 1673 small stars we find a 0.1% dip every 3.962 d. Two-minute data covering 227 transits give a box depth of 1091 +/- 125 ppm (empirical error), and two other reductions of the same observations agree. In retrospective tests at the original ephemeris, the dip recurs in nine later sectors not used in the search, 2.9-4.2 control standard deviations above the control mean, depending on filter and code (1.4-5.0 with refitted timings). A second analysis with new code finds a consistent depth and shape and no sign that a stable spot pattern causes the dip. Centroids and difference images place the source near the target. With the TESS pixel model and equal depths in both bands, resolved Gaia DR4 photometry of two predicted transits disfavours two of the three main neighbours. For a single host, circular orbit and non-grazing transit, the radius is 1.79 (+0.23/-0.21) Earth radii with our adopted stellar radius and about 1.6 Earth radii scaled to 30-45 Myr model radii. A strongly diluted, unresolved eclipsing binary at twice the period fits almost as well and remains a viable alternative. Imaging and multi-band transits can test it. A weaker 1.261-d dip recurs but depends on the reduction.",
-      "authors": [
-        "Branislav Mateáš"
-      ],
-      "url": "https://arxiv.org/abs/2612.36910v1",
-      "category": "astro-ph.EP",
-      "published": "2026-12-22",
-      "score": 4,
-      "tier": 2,
-      "instrument": "RC400"
-    },
-    {
       "arxiv_id": "2612.41210v1",
       "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
       "abstract": "PG 0812+482 is a pulsating hot subdwarf B (sdB) star in a wide, near-circular Gaia DR4 astrometric orbit ($P = 1003.89 \\pm 5.27\\,\\mathrm{d}$, $e < 0.107$). Combining the DR4 orbit and bias-corrected parallax with broadband optical-mid-infrared photometry yields a high astrometric mass function ($f_{\\mathrm{ast}} = 0.826^{+0.107}_{-0.091}\\,M_{\\odot}$) and a spectral energy distribution (SED) radius $R_1 = 0.1994^{+0.0084}_{-0.0078}\\,R_{\\odot}$. The SED shows no infrared excess, ruling out single or multiple main-sequence companions massive enough to explain the orbit and implying a compact companion. Across published surface gravities ($\\log g = 5.13$-$5.50$), the median companion mass spans $M_2 = 1.14$-$1.44\\,M_{\\odot}$. Core helium burning disfavors the lowest gravities, and the stable Roche-lobe overflow (RLOF) core-mass-period relation at $1004\\,\\mathrm{d}$ points to the highest ($\\log g = 5.50$), giving $M_1 = 0.459^{+0.067}_{-0.058}\\,M_{\\odot}$ and $M_2 = 1.439^{+0.171}_{-0.148}\\,M_{\\odot}$ at the canonical neutron-star mass. MESA models reproduce the observed sdB parameters, surface helium, and orbit through stable RLOF from a $\\sim 1.9$-$2.0\\,M_{\\odot}$ donor followed by a post-detachment helium flash, making PG 0812+482 a promising wide sdB+neutron-star candidate. An ultramassive ($\\sim 1.35\\,M_{\\odot}$) white dwarf remains allowed within $1σ$, and omitting the tentative DR4 parallax-bias correction would raise $M_2$. High-S/N blue-optical spectroscopy and targeted radial-velocity monitoring can test the gravity scale and the parallax zero point.",
@@ -748,41 +555,6 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.37927v1",
-      "title": "Reconstruction of the Global Three-dimensional Coronal Electron Density Using the Log-density Tomography Method with Multiview Coronagraph Observations",
-      "abstract": "Tomographic reconstructions of the global coronal electron density using white-light coronagraph observations from a single viewpoint have been extensively developed, whereas applications using simultaneous observations from multiple viewpoints remain relatively limited. Here we develop a log-density tomography technique for reconstructing the three-dimensional coronal electron density from single-view and multiview polarized-brightness (pB) observations. The new method avoids unphysical negative-density artifacts and recovers more compact and fine-scale density structures while preserving globally averaged radial density profiles consistent with previous approaches. Applied to coordinated observations from STEREO/COR1-A, STEREO/COR1-B, and SOHO/LASCO-C2, the technique enables static multiview tomographic reconstructions of the global corona at a cadence of approximately four days, substantially reducing the data-acquisition interval compared with single-view tomography. The resulting three-dimensional density distributions provide valuable quantitative constraints for evaluating global coronal magnetic and thermodynamic models, demonstrating the potential of multiview tomography for studying the structure and evolution of the global corona.",
-      "authors": [
-        "Tongjiang Wang",
-        "Shaela I. Jones",
-        "C. Nick Arge"
-      ],
-      "url": "https://arxiv.org/abs/2612.37927v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-22",
-      "score": 4,
-      "tier": 2,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.36240v1",
-      "title": "Far from home: Understanding the large offsets of short gamma-ray bursts with POSYDON",
-      "abstract": "The wide range of galactocentric offsets observed for short gamma-ray bursts (SGRBs) raises questions about how their double neutron star (DNS) progenitors evolve and migrate before merger. We investigate this using 25 DNS populations generated with POSYDON, following their trajectories through the gravitational potentials of 70 observed SGRB hosts while accounting for host-specific star-formation histories and host-association selection. Both moderate- and strong-kick prescriptions are statistically consistent with the observed offsets. Strong kicks provide the closest match to the full sample, while moderate kicks better reproduce offsets in the most confidently associated hosts. Across our galaxy models, $\\simeq20$--$30\\%$ of merging DNSs produced under the strong-kick prescription become gravitationally unbound from their hosts, compared with less than $2\\%$ under moderate kicks. Roughly $20\\%$ of strong-kick mergers would also fail the criterion for association with their true host, compared with only a few percent under moderate kicks. Nevertheless, $\\simeq 10$--$30\\%$ of DNS mergers have delay times shorter than 100 Myr across kick prescriptions, limiting the distances even strongly kicked binaries can travel. The predicted offsets also depend appreciably on host-galaxy assumptions: more extended progenitor birth distributions increase the median offsets under moderate kicks by approximately $50\\%$ in late-type galaxies, while accounting for galaxy evolution reduces median offsets in early-type hosts by factors of $\\simeq2$--$3$. Our results show that the observed SGRB offsets cannot be interpreted in terms of natal kicks alone, but depend on the evolutionary pathways of their progenitors and the galactic environments in which they form and merge.",
-      "authors": [
-        "Ish Gupta",
-        "Abhishek Chattaraj",
-        "Debatri Chattopadhyay",
-        "Michael Zevin",
-        "Wen-fai Fong",
-        "Vicky Kalogera"
-      ],
-      "url": "https://arxiv.org/abs/2612.36240v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-22",
-      "score": 4,
-      "tier": 2,
-      "instrument": "RC400"
-    },
-    {
       "arxiv_id": "2612.38871v1",
       "title": "Comparative Temporal Analysis of Swift/XRT Afterglows in Seven Gamma-Ray Bursts: Single and Broken Power-Law Models",
       "abstract": "We examined how gaps in coverage and short-lived peaks affect the decay slopes and break times inferred from seven gamma-ray burst (GRB) afterglows. We fitted single and continuous broken power laws to 5,637 flux measurements in the 0.3-10 keV band of the Swift X-Ray Telescope. Under an independent, asymmetric error model, one break lowered the corrected Akaike information criterion (AICc) relative to a single slope in six bursts. Two breaks gave the lowest AICc in five. GRBs 060729, 061121 and 090618 showed steep initial declines. In the first two bursts, masking early peaks had little effect on the initial slopes. Even with two breaks, the fits to both full light curves remained poor. The sum of squared standardized residuals per degree of freedom was 2.46 for GRB 060729 and 2.75 for GRB 061121. Resampling residuals in blocks widened the slope intervals. In GRB 221009A, removing one faint measurement changed the AICc advantage of two breaks over one from 82.89 to 82.41, but the breaks then reached their minimum allowed separation. Separate fits by readout mode performed comparably well. GRB 120711A lacked early coverage. A lower AICc alone cannot establish that a fitted segment represents a distinct emission phase.",
@@ -809,51 +581,6 @@
       "url": "https://arxiv.org/abs/2612.38453v1",
       "category": "astro-ph.HE",
       "published": "2026-12-23",
-      "score": 4,
-      "tier": 2,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.37799v1",
-      "title": "Hint of a Return? Steady Disk Polarization and a 6-8 keV Rise in 4U 1957+115",
-      "abstract": "We present the results of a second X-ray polarimetric observation of 4U 1957+115, a persistent black hole low-mass X-ray binary. IXPE observed this source in October and November 2025 for a net exposure of ~690 ks, simultaneously with NuSTAR and Swift/XRT. In the 2-8 keV energy band we measure a polarization degree of (2.0 +/- 0.3)% at a polarization angle of (-42 +/- 5)°, consistent with the values obtained in the previous observation performed in May 2023. The polarization degree stays close to 2% in the 2-6 keV energy band and rises to (8 +/- 2)% in the 6-8 keV band, where the polarization had not previously been detected. Across the full 2-8 keV band, the polarization angle shows no significant variations with energy. The broad-band spectrum is dominated by the accretion disk, which accounts for more than 99% of the 2-8 keV flux; a relativistic disk model returns a formally high spin but fits significantly worse than a non-relativistic multicolor disk model, so the spin is poorly constrained by the present spectral models. The high-energy rise of polarization degree, although suggestive of returning radiation, currently lacks both a spectral signature and a polarization angle rotation, and longer exposures with coverage beyond the current band will be required to establish it.",
-      "authors": [
-        "Yu-shan Ling",
-        "Fei Xie"
-      ],
-      "url": "https://arxiv.org/abs/2612.37799v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-22",
-      "score": 4,
-      "tier": 2,
-      "instrument": "MK67 (future spec.)"
-    },
-    {
-      "arxiv_id": "2612.36949v1",
-      "title": "Measurements of Ultra-high-energy Cosmic-ray Mass Composition Burdened by Systematic Uncertainties Coming from Air-shower Modelling",
-      "abstract": "The interpretation of ultra-high-energy cosmic-ray measurements in terms of primary mass composition is limited by uncertainties in the modelling of hadronic interactions in extensive air showers coming from extrapolations well beyond the kinematic and energy regimes accessible at the Large Hadron Collider. These extrapolations introduce substantial systematic uncertainties in the predicted depth of shower maximum (Xmax) and the muonic signal at the ground. Recent analyses of the Pierre Auger Observatory data indicate that modifications of the predicted depth of shower maximum and of the hadronic ground signal improve the simultaneous description of both observables. The latest hadronic interaction models reduce some discrepancies but do not eliminate the deficit in the simulated hadronic signal. The model extrapolations of the proton--proton inelastic cross-section remain compatible with measured data, while the true Xmax scale remains the main source of systematic uncertainty of the primary mass composition. The small fluctuations of the measured Xmax using Deep Neural Network above 40 EeV can constrain the predicted absolute scale of Xmax. Assuming pure nitrogen and iron nuclei as limiting mass compositions at the highest energies, the preliminary quasi model-independent constraints on the evolution of the primary fractions and implications for the muon deficit are discussed.",
-      "authors": [
-        "Jakub Vícha"
-      ],
-      "url": "https://arxiv.org/abs/2612.36949v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-22",
-      "score": 4,
-      "tier": 2,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.36367v1",
-      "title": "MUCUR GRMHD: Testing the Meridional-Plane Code, and Relativistic Jets from Equatorially Fed Kerr Black Holes",
-      "abstract": "We present the verification and first science application of the meridional-plane code of MUCUR, a family of general-relativistic magnetohydrodynamics (GRMHD) codes. The code evolves the Valencia equations in horizon-penetrating Kerr--Schild coordinates with HLLE fluxes and constrained transport. Tests in the meridional plane reproduce the Blandford--Znajek (BZ) power of split monopoles for a=0.5--0.99 to within 2%--6%, second-order convergence of Michel accretion through the horizon, mass and energy conservation in Bondi inflow onto a Kerr hole, the absence of the Meissner effect in conducting Wald magnetospheres, and the spin dependence of published magnetized-torus models. We then study a Kerr black hole fed by magnetized gas through an equatorial window, with both poles open, in twelve runs that vary the spin, field strength, feeding geometry and angular momentum of the supply. The inflow drags the vertical field onto the hole, and every spinning hole launches jets with 0.64--0.92 of the BZ power of the instantaneous horizon flux and efficiencies of 0.54, 1.33 and 2.05 for $a=0.5$, 0.9 and 0.99; a non-rotating hole collects the same flux but launches no jet. Without three-dimensional interchange modes, the flux grows beyond the saturation value of magnetically arrested disks until a magnetic eruption expels the gas, at a critical horizon flux that falls with spin and is independent, to within 12%, of the supply field strength. A wider supply raises the efficiency, and a supply whose angular momentum approaches that of the innermost stable orbit collects in a ring, supported partly by its rotation and mainly by gas pressure, and accretes in bursts.",
-      "authors": [
-        "Orhan Donmez",
-        "Ghulam Mustafa",
-        "Chengxun Yuan"
-      ],
-      "url": "https://arxiv.org/abs/2612.36367v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-22",
       "score": 4,
       "tier": 2,
       "instrument": "RC400"
