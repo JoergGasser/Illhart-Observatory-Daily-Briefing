@@ -1,10 +1,28 @@
 {
-  "generated_utc": "2026-12-31T14:07:52Z",
-  "date": "2026-12-31",
-  "total_fetched": 143,
-  "relevant_count": 37,
+  "generated_utc": "2027-01-01T14:44:42Z",
+  "date": "2027-01-01",
+  "total_fetched": 160,
+  "relevant_count": 39,
   "min_score": 3,
   "articles": [
+    {
+      "arxiv_id": "2612.49178v1",
+      "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects",
+      "abstract": "Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423. However, GRBs are not natural standard candles, and the calibration of their luminosity correlations has long faced fundamental difficulties due to the \"circularity problem\"---that is, the calculation of the relevant energy variables itself depends on cosmological model assumptions. The review compares three calibration routes: simultaneous fitting, low-redshift calibration with Type Ia supernovae, and calibration with observational $H(z)$ data from cosmic chronometers. It also examines machine learning as a reconstruction tool across these routes. We trace representative cosmological constraints to their burst samples, calibration data, and cosmological assumptions. Published analyses show how GRBs extend the redshift coverage of the Hubble diagram and provide consistency tests with supernovae, baryon acoustic oscillations, and measurements of the expansion rate. In the A118 and X-ray Platinum examples, adding GRBs did not reduce the reported uncertainty in the matter density parameter. Examples based on the Amati and Dainotti relations illustrate how sample selection, intrinsic scatter, and the geometry used in distance calibration shape these tests.",
+      "authors": [
+        "Wen-Tao Jiang",
+        "Xiu-Juan Li",
+        "Yan-Kun Qu",
+        "Yu-Peng Yang",
+        "Shuang-Xi Yi"
+      ],
+      "url": "https://arxiv.org/abs/2612.49178v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-30",
+      "score": 13,
+      "tier": 1,
+      "instrument": "RC400"
+    },
     {
       "arxiv_id": "2612.47088v1",
       "title": "1.88-m Kottamia Telescope in Time-Domain Astronomy: Opportunities and Challenges",
@@ -130,21 +148,6 @@
       "instrument": "MK67 (future spec.)"
     },
     {
-      "arxiv_id": "2612.45019v1",
-      "title": "Quantum-inspired tensor networks reveal hidden anomalies across incomplete multi-band astronomical surveys",
-      "abstract": "Large-scale multi-band surveys (Gaia DR4, Rubin LSST, Euclid, CSST) generate massive heterogeneous streams where missing passbands, heteroscedastic noise, and non-detection limits degrade deep generative detectors. Here we introduce a continuous-feature Matrix Product State (MPS) Born machine governed by a unified quantum Positive Operator-Valued Measure (POVM) contraction that analytically marginalizes missing passbands (exact Kraus channels), measurement uncertainties, and censored upper limits without imputation or retraining, while decomposing surprisal into 1-body and multi-body entanglement terms with closed-form conditional posteriors. Across nearly 300 million real sources spanning Gaia DR4 (including 106-dimensional continuous XP spectra), ZTF, 2026 Rubin LSST alerts, and Euclid DR1, MPS outperforms modern deep and parameter-free tabular baselines while running 8-153x faster on one CPU (4.7 min for 100% of the 296,695,703-star Gaia DR4 archive; 14.3 J per million alerts on CPU and 7.6 J directly metered on an L20 GPU), yielding zero-shot recoveries of pipeline-missed dark massive companions, extragalactic novae, missing-band microlensing, hostless Rubin superluminous supernovae, and uncataloged X-ray/radio extremes.",
-      "authors": [
-        "Bin Yang",
-        "Ce Yu"
-      ],
-      "url": "https://arxiv.org/abs/2612.45019v1",
-      "category": "astro-ph.IM",
-      "published": "2026-12-28",
-      "score": 11,
-      "tier": 1,
-      "instrument": "MK67 (future spec.)"
-    },
-    {
       "arxiv_id": "2612.48505v1",
       "title": "New Analysis of the Guest Star 185 CE: (Super)nova or Comet?",
       "abstract": "The nature of the guest star recorded near the Chinese asterism Nanmen in 185 CE and its association with the supernova remnant RCW 86 remain disputed. We reassess the record using early astrological terminology, newly studied star catalog data, seasonal sky descriptions, and naked-eye visibility simulations. The phrase \"chu Nanmen zhong\" should be translated as 'appeared within (the area of) Nanmen' and does not establish motion; the terms xi and nu do not specify fixed brightness levels, and the comparison 'as large as half a mat' does not distinguish a comet from a supernova. We favor the interpretation of an extraordinarily bright stellar transient over a comet. A sequential reading of the descriptions allows the brightness maximum significantly after the discovery date on 185 December 7. Together with the date of disappearance in early July 186 CE and the absence of strong nova candidates, this suggests a supernova rather than a nova. The date of disappearance allows both the Type II-L and Type Ia supernova. Catalog variants and seasonal reconstructions favor $α$ and $β$ Cen as the members of Nanmen, placing RCW 86 within the relevant region.",
@@ -155,21 +158,6 @@
       "url": "https://arxiv.org/abs/2612.48505v1",
       "category": "astro-ph.EP",
       "published": "2026-12-30",
-      "score": 10,
-      "tier": 1,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.44369v1",
-      "title": "Jump Detection Can Redden Asteroid Colors in Roman Commissioning Images",
-      "abstract": "Near-infrared colors provide an efficient way of identifying compositionally unusual asteroids for spectroscopic follow-up. In particular, extremely red asteroids may preserve clues to the radial transport of primitive material in the early Solar System. Here we show that the Nancy Grace Roman Space Telescope's default commissioning pipeline introduces a systematic, artificial reddening of asteroid colors. As an asteroid crosses detector pixels, the ramp fitter mistakes its transient signal rises for cosmic-ray hits; because Roman's point-spread function is sharper at shorter wavelengths, short-wavelength light is clipped more heavily. In a controlled test on a bright asteroid, enabling jump detection alone inflates its apparent F213/F106 flux ratio more than threefold. Across 158 asteroid tracks, default photometry yields systematically redder F106-F213 colors than uniform-weight photometry, with a median offset of 0.63 mag. This offset is more pronounced for brighter asteroids. Adopting a color threshold of 0.50 mag redder than the Sun, we find that 62 of 71 securely identified asteroids qualify as red candidates in default photometry, but 94% (58 of 62) no longer meet this criterion after reconstruction. Direct readout checks and flight-ramp injections confirm that reconstruction recovers most of the lost flux, while local sky noise limits faint-trail accuracy. However, without cosmic-ray rejection, unflagged transients in individual exposures can also produce extreme red outliers. We recommend cross-checking both reductions and inspecting individual exposures before interpreting asteroid colors. More broadly, our findings highlight the need for independent validation of moving-object colors in space-based infrared surveys.",
-      "authors": [
-        "Haichao Xu",
-        "Beibei Liu"
-      ],
-      "url": "https://arxiv.org/abs/2612.44369v1",
-      "category": "astro-ph.EP",
-      "published": "2026-12-28",
       "score": 10,
       "tier": 1,
       "instrument": "RC400"
@@ -192,22 +180,18 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.44713v1",
-      "title": "Short-Period Variability in Gaia DR4 and DREAMS DR1: A Catalog of 143 Sources and Fields",
-      "abstract": "Minute-to-hour photometric variability traces pulsation, fast rotation, and compact binaries in evolved stars, yet much of this regime exceeds the 25 cycles day$^{-1}$ ($P = 57.6$ min) ceiling of the general Gaia DR4 variability search. We catalog 143 short-period variable sources and fields from Gaia DR4 and DREAMS DR1: 97 primary period candidates, 7 reanalyses of prior periods or trials, and 39 follow-up targets. The 97 primary periods span 115.67 s to 109.20 min, with 26 below 10 min and 79 of the 89 Gaia candidates shorter than 57.6 min. As an external benchmark, the same search independently recovers known landmark systems published in Nature Astronomy and ApJL (including ultracompact binaries, Type Ia supernova progenitor candidates, BLAPs, and merger-remnant white dwarfs), which are excluded from the 143-target catalog. Multi-survey checks highlight two reasons archival classifier frequencies miss true periods: signals above the search limit and sparse-sampling aliases or half-period harmonics within it. Above the limit, Gaia and both ZTF bands recover an asymmetric 494.59 s pulse (0.181--0.193 mag) in a candidate high-gravity blue large-amplitude pulsator (HG-BLAP). Within it, sampling a 109.20 min sinusoid at the Gaia epochs directly reproduces a competing 1162.61 min catalog peak, while SkyMapper DR4 and ZTF confirm revised periods for a 64.26 min pulsator (C029) and a 14.64 hr eclipsing binary with unequal minima (C039).",
+      "arxiv_id": "2612.51160v1",
+      "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+      "abstract": "Flares at the centres of galaxies show how black holes feed and tear stars apart. But stars also explode there, and images from the ground easily blend such a supernova with the nucleus. Gaia can tell them apart: for ten years this satellite scanned the whole sky again and again, resolving details of about $0.1''$. We demonstrate this with a visible flare of 2019 in the Seyfert galaxy NGC 2110, which had been attributed to its active nucleus. Gaia's individual observations, now public, show that the light came from a separate source, $0.65''$ or 110 pc in projection from the black hole. The source outshone the visible nucleus, faded fivefold in 54 days, and was absent both before and after. Its luminosity, its fading and its spectra, also taken by Gaia, show that it was most likely a supernova. To our knowledge, this is the first transient separated from a galaxy's nucleus in Gaia's published pixels. Gaia could have revealed a source ten times fainter, or one several times closer to the nucleus. Its archive holds such observations for galaxies over the whole sky. They can uncover supernovae that hide among the flares ascribed to black holes, and leave a cleaner sample of flares that are truly nuclear.",
       "authors": [
-        "Xinghang Yu",
-        "Ce Yu",
-        "Jiayi Ma",
-        "Ranchi Wang",
-        "Bin Yang"
+        "Alexander Plavin"
       ],
-      "url": "https://arxiv.org/abs/2612.44713v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.51160v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-31",
       "score": 10,
       "tier": 1,
-      "instrument": "RC400"
+      "instrument": "MK67 (future spec.)"
     },
     {
       "arxiv_id": "2612.48431v1",
@@ -314,20 +298,15 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.45066v1",
-      "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
-      "abstract": "Most isolated neutron stars are born with large kicks of hundreds of km/s, but neutron stars in globular clusters and binaries demonstrate that some must receive weaker kicks. These have generally been difficult to measure since the velocities of the neutron star progenitors are usually unknown. Using Gaia Data Release 4 and archival Very Long Baseline Array astrometry, we show that the young (~90,000 yr) pulsar PSR J0614+2229 remains in its birth open cluster, Kronberger 12, and was thus born with a tiny natal kick, with 95% limits of < 3.0 km/s (transverse) and < 8.8 km/s (3D, using a published kick distribution as a prior). To our knowledge, this is the tightest upper limit on the natal kick of an isolated neutron star. It is in tension with the ~10-50 km/s kick floor from asymmetric neutrino emission suggested by supernova simulations, even for electron-capture supernovae. We constrain Kronberger 12's age to 30-250 Myr, and find that at $\\lesssim$ 40 Myr, PSR J0614+2229 could have formed from an ~8-9.5 M$_\\odot$ single star, possibly in an electron-capture supernova. At older cluster ages, binary evolution is required, and the lack of a close companion suggests that PSR J0614+2229's progenitor was the product of a merger of two intermediate-mass stars or white dwarfs.",
+      "arxiv_id": "2612.49271v1",
+      "title": "From MeV to PeV: supernova remnants across the gamma-ray sky",
+      "abstract": "Recent advances in gamma-ray astronomy offer new perspectives on the role of supernova remnants (SNRs) in the acceleration of Galactic cosmic rays (CRs). Spatially resolved observations and the extension of gamma-ray measurements to ultra-high energies provide complementary constraints on particle acceleration and transport throughout SNR evolution, revealing environments where different particle populations and acceleration sites coexist. Searches for escaped CRs also open new avenues for identifying other classes of accelerators, while novae allow us to probe shock acceleration in real time. We review these developments and discuss how CTAO, in synergy with other observatories, will advance our understanding of the origin of Galactic CRs.",
       "authors": [
-        "Geoffrey Mo",
-        "Adam T. Deller",
-        "Kareem El-Badry",
-        "Madeleine McKenzie",
-        "Anthony L. Piro",
-        "Cheyanne Shariat"
+        "M. Lemoine-Goumard"
       ],
-      "url": "https://arxiv.org/abs/2612.45066v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.49271v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-30",
       "score": 8,
       "tier": 1,
       "instrument": "RC400"
@@ -389,31 +368,6 @@
       "url": "https://arxiv.org/abs/2612.49076v1",
       "category": "astro-ph.HE",
       "published": "2026-12-30",
-      "score": 8,
-      "tier": 1,
-      "instrument": "RC400"
-    },
-    {
-      "arxiv_id": "2612.45298v1",
-      "title": "A Gravitationally Lensed Gamma-Ray Burst Pair Observed with Fermi and Swift",
-      "abstract": "GRB 251115A and GRB 251214B, two long gamma-ray bursts (GRBs) 29.23 days apart, appear to be two manifestations of one burst, strongly lensed by a galaxy at photometric redshift $z_{phot}\\approx0.70$. C. Buccellato found the pair in an AI-assisted search. We test the lensing hypothesis with data from the Fermi Gamma-ray Burst Monitor (GBM) and the Swift Burst Alert Telescope (BAT). Both lightcurves show a broad first episode with a shoulder, a sharp second pulse and a soft tail. A single four-pulse shape, scaled in amplitude, describes both bursts better than two independent shapes, with a Bayes factor of $\\ln BF=+29.6$, or odds of $\\approx10^{13}$:1, \"very strong evidence\" in everyday parlance. The afterglow of GRB 251214B lies only 2' from the center of the Fermi Large Area Telescope (LAT) error circle of GRB 251115A. An unrelated burst would match the lightcurve, spectrum, position and time this well with a probability of only $(0.7-1.6)\\times10^{-11}$ ($6.6-6.8σ$); after accounting for a search of the GBM and Swift catalogs, the significance is $\\approx5σ$. GRB 251115A, the first image, is $3.14^{+0.26}_{-0.23}$ times brighter than the second, with no significant dependence on energy. The time delay is measured to $\\pm0.010$ s (statistical) and $\\pm0.03$ s (systematic). Empirical relations and the ultraviolet detection of the afterglow suggest a source redshift of $z\\approx2.5$. An elliptical lens with an Einstein radius of $\\approx0.7$\", typical of a massive galaxy, reproduces the delay and the flux ratio, and predicts the first image $\\approx0.9$\" from the galaxy center. Rubin images taken before the bursts show a faint blue source near this position, which may be the lensed host galaxy of the GRB. With burst and lens positions measured to $\\sim0.005$\" and spectroscopic redshifts, the delay could yield the Hubble constant to $\\approx4$-16%.",
-      "authors": [
-        "Péter Veres",
-        "Nissim Fraija",
-        "Adam Goldstein",
-        "Eric Burns",
-        "V. Ashley Villar",
-        "Rosa Leticia Becerra",
-        "Thomas Freeman",
-        "Michael S. Briggs",
-        "Angus Jameson",
-        "Marianna Dafčíková",
-        "Oindabi Mukherjee",
-        "P. Narayana Bhat"
-      ],
-      "url": "https://arxiv.org/abs/2612.45298v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-28",
       "score": 8,
       "tier": 1,
       "instrument": "RC400"
@@ -491,52 +445,72 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.45464v1",
-      "title": "Luminous red novae: outer lobe overflow and the uncertainty in progenitor masses",
-      "abstract": "The masses of luminous red nova progenitors are inferred from archival photometry, and yellow supergiant progenitors are commonly interpreted as donors that have faded on the way to a delayed dynamical instability. We follow donors of 1 to $40\\,M_\\odot$ at mass ratios of 4, 6, and 10, including mass and angular momentum loss through $L_2$, until they reach the outer lobe at $L_3$ or the mass transfer rate runs away. Massive extended donors reach $L_3$ and hardly change. Only such donors match the four most luminous yellow supergiant progenitors, for which the fading interpretation fails within our grid. Lower mass giants reach $L_3$ but brighten, mostly in the last year, and resemble stars up to three times as massive. Compact donors run away first, fade, and resemble stars of one half to one third of their mass. The same position is thus reached by donors with masses differing by up to a factor of five. The interval between the archival image and the outburst reduces this ambiguity. The images of the giants predate their brightening, excluding the brightened donors and sometimes favouring substantially more massive donors that have faded. Donors that reach $L_3$ can account for every matched progenitor. Outflows through $L_2$ last years to centuries and may shape the precursors. Their emission can outshine faded donors, potentially biasing the identified progenitors towards donors that reach $L_3$. Progenitors are expected to avoid the hot, luminous part of the HR diagram.",
+      "arxiv_id": "2612.50518v1",
+      "title": "The Eclipse Timing Puzzle of DW UMa: Unstable Multi-Companion Models and a Magnetic-Activity Interpretation",
+      "abstract": "We present a comprehensive eclipse timing variation analysis of the SW Sextantis-type cataclysmic variable DW Ursae Majoris, utilizing a dataset of 924 primary minimum times spanning over four decades. The dataset combines archival literature times with new ground-based photometry and TESS short-cadence observations. A systematic comparison of 14 progressively nested eclipse timing models identifies a preferred phenomenological description comprising a linear component, a quadratic term, and two periodic components. The quadratic term indicates a secular increase in the orbital period, which we attribute to mass transfer from the secondary towards the primary. A companion-based interpretation of the two cyclic components yields orbital periods of 10.54 and 38.53 years. However, numerical N-body integrations show that the best-fit multi-companion configuration is dynamically unstable, while searches of the surrounding parameter space reveal no stable solutions consistent with the fitted parameters. We therefore evaluated magnetic activity in the M-type donor star as an alternative mechanism. Analyses utilizing the Applegate and Lanza frameworks show that their energetic feasibility depends sensitively on the donor's luminosity and the adopted ETV amplitude. Conversely, applying the Azimuthal Dynamo Wave framework demonstrates that driven changes in the non-axisymmetric quadrupole moment provide a physically viable and energetically consistent explanation for the observed timing modulations.",
       "authors": [
-        "Natalia Ivanova",
-        "Divjot Sachdeva"
+        "Ezgi Sertkan",
+        "Özgür Baştürk",
+        "Ekrem M. Esmer",
+        "Furkan Akar",
+        "Barış Güler"
       ],
-      "url": "https://arxiv.org/abs/2612.45464v1",
+      "url": "https://arxiv.org/abs/2612.50518v1",
       "category": "astro-ph.SR",
-      "published": "2026-12-28",
+      "published": "2026-12-31",
       "score": 6,
       "tier": 2,
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.44594v1",
-      "title": "Tracing Cepheid Radial Velocity Signatures through NEOWISE Mid-Infrared Light Curves in the LMC",
-      "abstract": "Classical Cepheids are fundamental distance indicators whose pulsation properties can be investigated through both photometric and spectroscopic observations. In this work, we explore the potential of mid-infrared light curves from the NEOWISE survey to investigate radial velocity variations in Cepheids in the Large Magellanic Cloud (LMC). Our approach takes advantage of the weaker contribution of effective temperature variations to the observed flux at infrared wavelengths, making the light curves more sensitive to changes in stellar radius. We examine the first derivatives of the W1-band (3.4 micron) light curves to investigate the radial motion of the stellar surface. We compare the first-derivative curves with the spectroscopic radial velocity measurements presented by Storm et al. (2011), which were obtained in the optical wavelength range using HARPS. The comparison shows that the W1 light-curve derivatives reproduce the general behaviour of the spectroscopic radial velocity variations, although some differences remain due to residual temperature effects and differences in the atmospheric layers sampled by photometric and spectroscopic observations. These results demonstrate the potential of mid-infrared photometry as a complementary approach to investigating Cepheid radial motions. Further studies involving larger samples and different metallicity environments will help establish the reliability of this method and explore its potential application to the Baade-Wesselink technique.",
+      "arxiv_id": "2612.49283v1",
+      "title": "Testing gravitational-wave-driven chirp from SMBH binaries using PTF observations",
+      "abstract": "We test whether the Palomar Transient Factory (PTF) quasar lightcurves contain evidence for gravitational wave (GW)-driven chirps from inspiraling supermassive black hole binaries. We apply a Bayesian chirp-plus-damped-random-walk (DRW) model to PTF-matched simulations and to 35,383 observed quasars. The injection study shows that PTF cadence and baseline can recover a periodic component most efficiently for periods of roughly three months to one year when the chirp amplitude is a few times larger than the stochastic component. The same simulations also show that a DRW realization can mimic a few coherent periodic cycles, but it does not produce a significant frequency derivative. Applying a $z_{\\rm A,th}=5$ amplitude threshold to the real PTF sample yields 33 apparent multi-cycle chirp-model fits. These fits are not persistent when the time baseline is extended with ASAS-SN and ZTF data, indicating that no evidence of GW-driven chirp is found in the PTF sample. DRW-only simulations overpredict the number of simpler periodicity-like detections, so amplitude and frequency significance alone cannot separate chirps from DRW noise.",
       "authors": [
-        "Mahdi Abdollahi",
-        "Atefeh Javadi"
+        "Chengcheng Xin",
+        "Ashley Villar",
+        "Maria Charisi"
       ],
-      "url": "https://arxiv.org/abs/2612.44594v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.49283v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-30",
       "score": 6,
       "tier": 2,
-      "instrument": "MK67 (future spec.)"
+      "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.44089v1",
-      "title": "Combining Heterogeneous Photometric Redshift Estimators: A Test of Post-hoc Ensemble Strategies on Rubin Observatory Data Preview 1",
-      "abstract": "For applications of photometric redshift (photo-$z$) estimates involving sample selection, it is desirable to reconcile or otherwise choose from multiple estimates that may disagree with one another. However, template-fitting, empirical, and image-based photo-$z$ estimators tend to underperform in different regions of color-magnitude-redshift space, suggesting a route toward combining outputs for this purpose. We combine five unmodified estimators on Rubin Observatory Data Preview 1 (DP1) sources in the Extended Chandra Deep Field-South (ECDF-S). The combined estimates are meant for per-object decisions, such as selecting targets for spectroscopic follow-up, not for population-level inference. We test reliability weighting, which averages the estimates with weights that decrease with a second-stage prediction of each estimator's per-object error, and direct regression of the redshift, including with the tabular foundation model TabPFN. On 1042 held-out galaxies with reference redshifts $z\\le0.8$, reliability weighting and TabPFN reduce scatter by 17% and 21% and outlier rate by 40% and 45% relative to the best single estimator, and do not differ significantly. The median, a fixed-rule baseline, recovers most of the reduction in outlier rate but only a third of that in scatter. TabPFN reaches the same accuracy from photometry alone; adding the base estimates halves its bias at $z<0.5$. Both give redshift distributions with a 16-17% lower continuous ranked probability score; those of TabPFN are calibrated. Applied without refitting to Data Preview 2 in ECDF-S and COSMOS, both keep a significant reduction in outlier rate, and the weights down-weight an estimator that fails in COSMOS.",
+      "arxiv_id": "2612.50200v1",
+      "title": "Asteroids in full color: a unified SDSS-SkyMapper catalog and taxonomy",
+      "abstract": "Broadband colors from wide-field surveys are the main source of taxonomic information for most asteroids. Merging surveys in a common photometric system increases the size and homogeneity of color catalogs. The near-ultraviolet (near-UV) u band helps to separate the primitive complexes. We build a homogeneous catalog of asteroid colors from SDSS DR17, Stripe 82, and SkyMapper DR4, and derive probabilistic taxonomic classifications and phase-color trends. Asteroids were identified with SkyBoT ephemerides, and stationary and spurious sources were removed. The SkyMapper colors were transformed into the SDSS system and averaged with the SDSS colors. We classified the asteroids into ten taxonomic complexes with a Bayesian classifier based on four colors, and tested it by cross-validation against spectroscopic classes. The catalog provides SDSS-system colors for 566,120 asteroids (485,268 from SDSS and 152,070 from SkyMapper, with 71,218 in common). Of the 484,956 asteroids with at least two color indices, 262,346 (54.1%) received a taxonomic label. The S, C, and X complexes account for 86.6% of them. The complexes recover the expected albedo ordering and the radial compositional gradient of the main belt, although the classifier does not use albedo. The u-g color separates the C complex into groups with a flat near-UV continuum and with near-UV absorption consistent with hydrated silicates. The u-g phase slope is steepest for the silicate group and smallest for the primitive group. In g-r the primitive and X groups become bluer with phase angle. At faint magnitudes, members of the narrow complexes are increasingly assigned to broader ones. Individual asteroids with a rare-complex label require spectroscopic confirmation.",
       "authors": [
-        "Ruixing Liang",
-        "Aadya Agrawal",
-        "Gautham Narayan",
-        "Alex I. Malz",
-        "John Franklin Crenshaw",
-        "Joshua S. Speagle",
-        "Biprateep Dey"
+        "A. Sergeyev",
+        "B. Carry",
+        "F. Tinaut-Ruano",
+        "C. Wolf",
+        "C. Onken",
+        "I. Slyusarev"
       ],
-      "url": "https://arxiv.org/abs/2612.44089v1",
-      "category": "astro-ph.IM",
-      "published": "2026-12-28",
-      "score": 6,
+      "url": "https://arxiv.org/abs/2612.50200v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-31",
+      "score": 5,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.51057v1",
+      "title": "Neutrino-Dark Matter Interactions in Spikes: Matter Potential, Flavor Composition, and Neutrino Mass",
+      "abstract": "Coherent forward scattering of neutrinos propagating in a dark matter (DM) background can modify their flavor composition. This effect can be large for high-energy neutrinos from active galactic nuclei, which cross the dense DM spike expected around the central black hole. We derive general expressions for the neutrino matter potential and DM-dependent neutrino mass for the case of fermion, scalar and vector DM with an isotropic momentum distribution, interacting with spin-$(0,\\, \\frac{1}{2},\\, 1)$ messengers. We then focus on Yukawa interactions of neutrinos with a dark sector consisting of a complex scalar and a Dirac fermion, with the lighter of the two identified as the DM. We constrain the couplings from cosmology, supernova 1987A, NGC~1068 neutrino flux, direct detection, decays of mesons, $τ$-lepton and $Z$ boson, and from the $W^\\pm$ boson mass measurements. We show that the DM spike around the black hole survives only if the DM is an asymmetric relic with an exactly conserved dark $U(1)$ quantum number. Under these conditions we find regions of parameter space where the neutrino flavor composition is modified at a level observable in future neutrino telescope data. Finally, we propose and analyze four radiative neutrino mass models wherein neutrino masses are induced through loop diagrams with dark sector particles, which are compatible with stable DM spikes.",
+      "authors": [
+        "K. S. Babu",
+        "Soumya Bonthu",
+        "P. S. Bhupal Dev",
+        "Anil Thapa"
+      ],
+      "url": "https://arxiv.org/abs/2612.51057v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-31",
+      "score": 5,
       "tier": 2,
       "instrument": "RC400"
     },
@@ -556,26 +530,58 @@
       "instrument": "RC400"
     },
     {
-      "arxiv_id": "2612.45302v1",
-      "title": "A standard candle two billion years after the Big Bang",
-      "abstract": "Type Ia supernovae serve as standardizable candles through an empirical relation between peak luminosity, light-curve width and color calibrated in the nearby Universe. Whether this relation holds in the younger, more metal-poor stellar populations of the early Universe remains uncertain. Here we report SN 2026afyl, an unlensed Type Ia supernova at redshift $z=3.057$ discovered with the James Webb Space Telescope. Its projected separation of 2.1 kiloparsecs from the center of the compact, metal-poor host galaxy allowed us to obtain a rest-frame optical spectrum with little host contamination. The spectrum shows the silicon and calcium absorption features of a normal Type Ia supernova. A joint fit to the spectrum and three epochs of imaging places both its light-curve width and color within the ranges commonly used for cosmology. Applying the local luminosity calibration yields a distance modulus that differs from the prediction of a spatially flat $Λ$ cold dark matter cosmology by $-0.01\\pm0.18$ magnitudes. This agreement suggests that the luminosity relation used to standardize nearby Type Ia supernovae already held two billion years after the Big Bang.",
+      "arxiv_id": "2612.50787v1",
+      "title": "Simultaneous H$α$ Polarimetric and Spectral Differential Imaging of AB Aur: A Localized H$α$ Excess at $f_1$ and the Optical Variation of AB Aur b",
+      "abstract": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b). We present 2024 Subaru/SCExAO+VAMPIRES imaging with simultaneous narrowband H$α$ and adjacent-continuum (H$α$_cont) filters, which allows polarimetric and spectral differential imaging (PDI and SDI) on the same data set, with simultaneous SCExAO/CHARIS near-infrared imaging, and re-reduced 2021 VLT/SPHERE/ZIMPOL H$α$/continuum data. VAMPIRES detected AB Aur b in total intensity in both filters, with no large change in shape and a polarization below $24\\%$. CHARIS also detected it, whereas ZIMPOL did not. Since 2020 its optical flux has varied more than the star's, while its near-infrared brightness remained similar, suggesting they trace different components. Like the HST H$α$ variability, this is a potential signature of variable accretion. These results and earlier near-infrared and H$α$ observations are consistent with an accreting object embedded in circumplanetary material. In H$α$ polarized intensity the $S_2$ spiral, the bridge and the $f_1$ arm are detected. The $f_1$ arm follows a logarithmic spiral of sky pitch angle $67^\\circ \\pm 6^\\circ$ out to an inflection node at $29 \\pm 2$ au, beyond which it flattens to $39^\\circ \\pm 4^\\circ$. After SDI, only $f_1$ retains a likely H$α$ excess, which coincides with the brightest polarized emission at its radius in both filters and can arise from a local density or illumination enhancement scattering the stellar H$α$ line or from in-situ H$α$. The suppression of $S_2$ and the bridge and the stable stellar line-to-continuum ratio suggest that the excess is local to $f_1$ and may include an in-situ component.",
       "authors": [
-        "Ming-Yang Zhuang",
-        "Lei Hu",
-        "Yue Shen",
-        "Zhiwei Pan",
-        "Justin D. R. Pierel",
-        "Lifan Wang",
-        "Michael Engesser",
-        "Matthew Siebert",
-        "Zachary Stone",
-        "Feige Wang",
-        "Qiaoya Wu"
+        "Taichi Uyama",
+        "Miles Lucas",
+        "Jun Hashimoto",
+        "Ya-Wen Tang",
+        "Yuuhiko Aoyama",
+        "Thayne Currie",
+        "Ruobing Dong",
+        "Olivier Guyon",
+        "Kellen Lawson",
+        "Julien Lozi",
+        "Maxwell Millar-Blanchaer",
+        "Barnaby Norris",
+        "Motohide Tamura",
+        "Peter Tuthill",
+        "Manxuan Zhang",
+        "Kyohoon Ahn",
+        "Jeffrey Chilcote",
+        "Vincent Deo",
+        "Tyler Groff",
+        "Nemanja Jovanovic",
+        "Sandrine Juillard",
+        "Yoshito Ono",
+        "Garima Singh",
+        "Nour Skaf",
+        "Sébastien Vievard"
       ],
-      "url": "https://arxiv.org/abs/2612.45302v1",
-      "category": "astro-ph.HE",
-      "published": "2026-12-28",
-      "score": 5,
+      "url": "https://arxiv.org/abs/2612.50787v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-31",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.49240v1",
+      "title": "Organic complexity in UV-irradiated CH$_3$OH:NH$_3$ ice residues",
+      "abstract": "Meteorites contain a vast array of organic molecules, some of which may have contributed to prebiotic chemistry on early Earth. One potential source of this molecular complexity is the energetic processing of interstellar and protostellar ices, where ultraviolet (UV) radiation gives rise to radicals, driving a rich organic ice chemistry. To investigate this organic production channel, we irradiate methanol-ammonia (CH$_3$OH:NH$_3$) ice analogs under astrophysically relevant conditions, including isotopically labeled mixtures to confirm carbon and nitrogen assignments. Following UV irradiation and thermal processing, refractory organic residues are recovered and analyzed using high-resolution Orbitrap mass spectrometry. The residues contain a diverse suite of organic products, including hexamethylenetetramine (HMT) and related compounds, and are enriched in nitrogen but depleted in oxygen relative to the starting ice composition (starting ice: C/O:H/C:N/C = 1.0:5.0:0.3; residue: 5.1:1.9:0.5). We identify seventeen molecular formulas consistent with amino acids, including formulas corresponding to fifteen of the twenty proteinogenic amino acids. These include molecular formulas consistent with arginine, asparagine, and a C$_7$ amino acid that, to our knowledge, have not previously been reported in astrophysical ice analog experiments, although structural isomers cannot be distinguished by the present analysis. Eleven of these overlap with formulas reported in samples from asteroid Bennu. These results demonstrate that UV processing of ammonia-rich interstellar ice analogs produces chemically diverse, nitrogen-rich organic residues containing numerous molecular formulas consistent with amino acids, supporting interstellar ice photochemistry as a source of prebiotically relevant organic material incorporated into primitive asteroids and meteorites.",
+      "authors": [
+        "Marissa A. Maney",
+        "Mahesh Rajappan",
+        "Noam Lotem",
+        "John M. Eiler",
+        "Karin I. Öberg"
+      ],
+      "url": "https://arxiv.org/abs/2612.49240v1",
+      "category": "astro-ph.EP",
+      "published": "2026-12-30",
+      "score": 4,
       "tier": 2,
       "instrument": "RC400"
     },
@@ -643,6 +649,42 @@
       "url": "https://arxiv.org/abs/2612.45760v1",
       "category": "astro-ph.EP",
       "published": "2026-12-29",
+      "score": 4,
+      "tier": 2,
+      "instrument": "MK67 (future spec.)"
+    },
+    {
+      "arxiv_id": "2612.50387v1",
+      "title": "Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfvénic turbulence",
+      "abstract": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity. We derive its equations for both systems from magnetohydrodynamics and, for the fusion system, also as a collisional limit of gyrokinetics with strong electron- or ion-temperature-gradient drive. The model has a single dimensionless parameter, $Λ$: for the atmosphere, the ratio of the Brunt-Väisälä frequency to the Alfvén frequency; for the $Z$-pinch, the normalised pressure gradient. At large $Λ$, energy is injected both into 2D interchange modes and directly into 3D fluctuations near the parallel outer scale, and is transferred to small scales via an Alfvénic turbulent cascade. The leading coherent channel for nonlocal energy transfer out of the 2D modes is a secondary Kelvin-Helmholtz-type instability that persists at finite parallel wavenumbers. Below a critical value of $Λ$, the dynamics collapse into a 2D, electrostatic state: zonal flows suppress turbulence in high-shear regions, while the pressure gradient flattens where the shear is weak, forming a \"staircase\" profile. Heat transport in this regime is highly sensitive to the form of the dissipation: Laplacian viscosity leads to predator-prey oscillations between turbulent bursts and zonal-flow suppression, while higher-order dissipation allows robust transport barriers to persist indefinitely. Finally, if the 2D motions are artificially suppressed (a simple model of line-tying), the system can undergo a subcritical transition to sustained turbulence, which we argue is enabled by fast magnetic reconnection. This state spontaneously breaks the symmetry of the Alfvén waves' propagation direction, giving rise to imbalanced Alfvénic turbulence; we develop a scaling theory for its heat flux.",
+      "authors": [
+        "William A. Clarke",
+        "Alexander A. Schekochihin",
+        "Toby Adkins",
+        "Plamen G. Ivanov",
+        "Michael A. Barnes",
+        "David N. Hosking",
+        "Jonathan Squire"
+      ],
+      "url": "https://arxiv.org/abs/2612.50387v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-31",
+      "score": 4,
+      "tier": 2,
+      "instrument": "RC400"
+    },
+    {
+      "arxiv_id": "2612.50319v1",
+      "title": "Doppler-induced photometric variability in unequal-mass binaries and Galactic centre objects as its limiting case",
+      "abstract": "Context. The radial motion of astrophysical sources modifies their observed spectral energy distributions through relativistic Doppler beaming, potentially producing measurable photometric variability. Aims. We investigate the wavelength dependence of Doppler-induced photometric variability in binaries and objects orbiting supermassive black holes, and explore its potential for identifying candidate dormant black-hole binaries. Methods. We apply relativistic transformations of spectral flux density to thermal emission models. For unresolved binaries, we combine the component fluxes and introduce a bolometrically defined characteristic temperature as an approximate guide to passband selection. We derive limiting orbital periods and velocities using the Roche-lobe constraint. Results. Representative main-sequence binaries exhibit peak-to-peak variations of several millimagnitudes, including approximately 0.003 mag for a K0V + M0V binary at 573--583 nm. Our illustrative thermal model of Cen X-3, which hosts an accreting neutron star, yields approximately 0.014 mag in the 5--30 keV band. For S2 in the Galactic centre, we obtain 0.024 mag in the $K$ band; dusty objects may exhibit larger fractional variations. The limiting orbital periods of detached black-hole binaries range from less than a day for compact main-sequence companions to several years for red supergiants. Conclusions. Precision multi-band photometry can complement spectroscopy and astrometry in characterising orbital motion and identifying candidate dormant black-hole binaries. Detectability depends on the component spectra, orbital configuration, passband, and competing variability.",
+      "authors": [
+        "Jakub Vyskočil",
+        "Michal Zajaček",
+        "Petr Kurfürst"
+      ],
+      "url": "https://arxiv.org/abs/2612.50319v1",
+      "category": "astro-ph.SR",
+      "published": "2026-12-31",
       "score": 4,
       "tier": 2,
       "instrument": "MK67 (future spec.)"
@@ -732,23 +774,18 @@
       "instrument": "MK67 (future spec.)"
     },
     {
-      "arxiv_id": "2612.45433v1",
-      "title": "Revisiting V375 Cep and NGC 7142 in the Gaia Era: An Eclipsing Binary and Its Open Cluster Environment",
-      "abstract": "We present a comprehensive analysis of the detached eclipsing binary V375 Cep and its host open cluster NGC 7142 by combining photometric, spectroscopic, astrometric, chemical, and evolutionary constraints. For the first time, the spectra of the two components of V375 Cep are disentangled and analyzed independently. We derive masses of $1.294^{+0.020}_{-0.018}$ and $0.873^{+0.015}_{-0.013}\\,M_\\odot$, radii of $1.628^{+0.016}_{-0.018}$ and $0.895^{+0.031}_{-0.020}\\,R_\\odot$, effective temperatures of $6060^{+157}_{-62}$ and $5072^{+197}_{-43}$ K, and metallicities of $[{\\rm Fe/H}]=+0.19^{+0.11}_{-0.02}$ and $+0.22^{+0.08}_{-0.06}$ dex for the primary and secondary, respectively. MESA binary evolution models indicate an age of $3.3\\pm0.1$ Gyr and predict that the primary will fill its Roche lobe in about 1.2 Gyr, initiating future mass transfer. For NGC 7142, the MCMC analysis of \\textit{Gaia} DR3 photometry using PARSEC isochrones yields a distance of $2467^{+205}_{-100}$ pc, an age of $3.3^{+0.7}_{-0.4}$ Gyr, and a mildly super-solar metallicity of [Fe/H]$=+0.19^{+0.06}_{-0.07}$ dex. We identify eight BSS candidates and obtain a photometric binary fraction of $0.390\\pm0.023$ for systems with $q\\geq0.5$. The close agreement between V375 Cep and NGC 7142 in astrometry, systemic velocity, kinematics, Galactic orbital properties, age, reddening, and metallicity strongly supports cluster membership. The detailed abundance pattern of the primary is also broadly consistent with published cluster abundances, although element-dependent differences remain. These results establish V375 Cep as a well-characterized benchmark for testing stellar and binary evolution in the controlled environment of an intermediate-age open cluster.",
+      "arxiv_id": "2612.49668v1",
+      "title": "Walecka meets Bethe--Weizsäcker: From infinity to nuclei and beyond",
+      "abstract": "Starting from Walecka-type models of quantum hadrodynamics (QHD) within the mean-field approximation for infinite homogeneous nuclear matter, I estimate all five coefficients of the Bethe--Weizsäcker mass formula without introducing additional free parameters. Remarkably, not a single differential equation needs to be solved numerically throughout the entire nuclear matter calculation, which reduces to algebraic equations and numerical quadratures. The only additional ansatz regarding the spatial structure of nuclear matter is the density profile $n(z)$. Both the Heaviside and Woods--Saxon distributions are considered, with the diffuseness of the latter determined variationally. The introduction of a diffuse surface reduces the surface coefficient from 46--54 MeV to 19--21 MeV. For four QHD parametrizations, the predicted binding energies per nucleon of eleven benchmark nuclei exhibit mean absolute percentage deviations below 2\\% relative to the AME2020 data, after readjusting the scalar meson mass without altering any homogeneous matter properties. For the L3$ωρ$ parametrization, the analysis is extended to 250 nuclei, yielding mean deviations of only 0.62\\% and 0.59\\% for the constant and mass-dependent asymmetry coefficients, respectively. I further construct a unified neutron star equation of state (EOS) in which the same QHD parametrization describes nuclear clusters, the free neutron gas, and homogeneous matter in $β$ equilibrium. Comparison with CUTER v2 reveals remarkable agreement throughout the outer crust and relative differences of $\\lesssim 0.5\\%$ in all analyzed macroscopic neutron star properties, despite the considerable simplicity of the proposed formalism.",
       "authors": [
-        "Gökhan Yücel",
-        "Eric L. Sandquist",
-        "Remziye Canbay",
-        "Matthew Shetrone",
-        "Volkan Bakış",
-        "Selçuk Bilir"
+        "Luiz L. Lopes"
       ],
-      "url": "https://arxiv.org/abs/2612.45433v1",
-      "category": "astro-ph.SR",
-      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.49668v1",
+      "category": "astro-ph.HE",
+      "published": "2026-12-31",
       "score": 4,
       "tier": 2,
-      "instrument": "MK67 (future spec.)"
+      "instrument": "RC400"
     },
     {
       "arxiv_id": "2612.46832v1",
